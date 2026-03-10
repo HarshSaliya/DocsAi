@@ -1,13 +1,13 @@
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, VectorParams, PointStruct
 from pdf_processor import PdfProcessor
-from embedder import Emberdder
+from embedder import Embedder
 from config import FILE_PATH, QDRANT_URL, COLLECTION_NAME
 
 class VectorStore:
     def __init__(self):
         self.client = QdrantClient(url=QDRANT_URL)
-        self.emberdder = Emberdder()
+        self.embedder = Embedder()
 
     def save_in_vector_store(self, pdf_path):
         pdf_processor = PdfProcessor(pdf_path)
@@ -21,7 +21,7 @@ class VectorStore:
                 vectors_config=VectorParams(size=384, distance=Distance.COSINE),
             )
 
-        vector_chunk = self.emberdder.encoder(chunk_list=chunks)
+        vector_chunk = self.embedder.encoder(chunk_list=chunks)
 
         # Use PointStruct and upsert to explicitly store vectors and payload chunks
         points = [

@@ -1,17 +1,16 @@
 from vector_store import VectorStore
-from embedder import Emberdder
+from embedder import Embedder
 from llm import Llm
 from config import COLLECTION_NAME
 
 class RagPipeline:
     def __init__(self):
         self.vector_store = VectorStore()
-        self.embedder = Emberdder()
         self.llm = Llm()
 
     def ask(self, question: str) -> str:
         #Convert user question into vector
-        query_vector = self.embedder.encoder(chunk_list=[question])[0]
+        query_vector = self.vector_store.embedder.encoder(chunk_list=[question])[0]
         
         #Search database for relevant chunks
         search_results = self.vector_store.client.query_points(
