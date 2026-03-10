@@ -1,5 +1,5 @@
 import re
-
+from config import FILE_PATH
 from pypdf import PdfReader
 
 
@@ -85,7 +85,7 @@ class PdfProcessor:
 
 
 if __name__ == "__main__":
-    pdf_processor = PdfProcessor("pdfs/laws.pdf")
+    pdf_processor = PdfProcessor(FILE_PATH)
     text = pdf_processor.extract_text()
     chunks = pdf_processor.split_into_chunks(text)
     print(f"Total chunks: {len(chunks)}\n")

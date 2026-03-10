@@ -3,7 +3,7 @@ from rag_pipeline import RagPipeline
 if __name__ == "__main__":
     pipeline = RagPipeline()
     
-    question = "what is lbw and what is full form of lbw?"
+    question = "when Non-striker leaving ground erly ?"
     
     print(f"QUESTION: {question}\n")
     

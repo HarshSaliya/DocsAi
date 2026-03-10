@@ -1,7 +1,7 @@
 from vector_store import VectorStore
 from embedder import Emberdder
 from llm import Llm
-
+from config import COLLECTION_NAME
 
 class RagPipeline:
     def __init__(self):
@@ -15,10 +15,11 @@ class RagPipeline:
         
         #Search database for relevant chunks
         search_results = self.vector_store.client.query_points(
-            collection_name="cricket_laws", 
+            collection_name=COLLECTION_NAME, 
             query=query_vector, 
-            limit=3
+            limit=5
         ).points
+
         
         #Combine chunks into a single context string
         context = ""
