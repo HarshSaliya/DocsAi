@@ -1,8 +1,8 @@
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, VectorParams, PointStruct
-from pdf_processor import PdfProcessor
-from embedder import Embedder
-from config import FILE_PATH, QDRANT_URL, COLLECTION_NAME
+from app.pdf_processor import PdfProcessor
+from app.embedder import Embedder
+from app.config import FILE_PATH, QDRANT_URL, COLLECTION_NAME
 
 class VectorStore:
     def __init__(self):
@@ -13,7 +13,6 @@ class VectorStore:
         pdf_processor = PdfProcessor(pdf_path)
         text = pdf_processor.extract_text()
         chunks = pdf_processor.split_into_chunks(text)
-        
         
         if not self.client.collection_exists(collection_name=COLLECTION_NAME):
             self.client.create_collection(
@@ -50,3 +49,6 @@ if __name__ == "__main__":
     finally:
         vector_store.close()
 
+
+
+#  add agentic rag insted of simple search alog

@@ -1,9 +1,9 @@
-from rag_pipeline import RagPipeline
+from app.rag_pipeline import RagPipeline
 
 if __name__ == "__main__":
     pipeline = RagPipeline()
     
-    question = "when Non-striker leaving ground erly ?"
+    question = "What happens if the ball hits the boundary without touching the ground ?"
     
     print(f"QUESTION: {question}\n")
     

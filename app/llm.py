@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 from groq import Groq
-from config import GROQ_API_KEY
+from app.config import GROQ_API_KEY
 
 
 class Llm:

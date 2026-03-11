@@ -1,7 +1,7 @@
-from vector_store import VectorStore
-from embedder import Embedder
-from llm import Llm
-from config import COLLECTION_NAME
+from app.vector_store import VectorStore
+from app.embedder import Embedder
+from app.llm import Llm
+from app.config import COLLECTION_NAME
 
 class RagPipeline:
     def __init__(self):
@@ -16,7 +16,7 @@ class RagPipeline:
         search_results = self.vector_store.client.query_points(
             collection_name=COLLECTION_NAME, 
             query=query_vector, 
-            limit=5
+            limit=7
         ).points
 
         

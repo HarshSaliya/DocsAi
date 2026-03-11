@@ -1,9 +1,9 @@
 from sentence_transformers import SentenceTransformer
-
+from app.config import EMBEDDER_MODEL
 
 class Embedder:
     def __init__(self):
-        self.model = SentenceTransformer("all-MiniLM-L6-v2")
+        self.model = SentenceTransformer(EMBEDDER_MODEL)
 
     def encoder(self, chunk_list: list[str]) -> list:
         vectors = self.model.encode(chunk_list)
