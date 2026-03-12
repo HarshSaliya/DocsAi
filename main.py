@@ -3,7 +3,7 @@ from app.rag_pipeline import RagPipeline
 if __name__ == "__main__":
     pipeline = RagPipeline()
     
-    question = "What happens if the ball hits the boundary without touching the ground ?"
+    question = "what is  THE FOLLOW-ON ? "
     
     print(f"QUESTION: {question}\n")
     

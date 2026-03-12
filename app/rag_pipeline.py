@@ -1,5 +1,4 @@
 from app.vector_store import VectorStore
-from app.embedder import Embedder
 from app.llm import Llm
 from app.config import COLLECTION_NAME
 
@@ -19,10 +18,14 @@ class RagPipeline:
             limit=7
         ).points
 
-        
-        #Combine chunks into a single context string
+        # Qdrant client already returns results sorted by score in descending order (highest score first)
+        # So we just take the first 3 results
+        top_chunks = search_results[:3]
+
+        # Combine chunks into a single context string
         context = ""
-        for result in search_results:
+        for result in top_chunks:
+            print(f"Score: {result.score:.4f} | Chunk: {result.payload['text'][:100]}")
             context += f"- {result.payload['text']}\n\n"
             
         print(f"--- Retrieved Context ---\n{context}\n")
