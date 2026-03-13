@@ -15,12 +15,14 @@ class RagPipeline:
         search_results = self.vector_store.client.query_points(
             collection_name=COLLECTION_NAME, 
             query=query_vector, 
-            limit=7
+            limit=20,
+            score_threshold=0.75,
+            with_payload=True
         ).points
 
         # Qdrant client already returns results sorted by score in descending order (highest score first)
         # So we just take the first 3 results
-        top_chunks = search_results[:3]
+        top_chunks = search_results[:8]
 
         # Combine chunks into a single context string
         context = ""
@@ -30,6 +32,7 @@ class RagPipeline:
             
         print(f"--- Retrieved Context ---\n{context}\n")
 
+        
         # 4. Pass the context and the question to the LLM
         answer = self.llm.get_answer(context=context, question=question)
         
