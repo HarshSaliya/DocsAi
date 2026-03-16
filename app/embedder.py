@@ -18,3 +18,4 @@ if __name__ == "__main__":
     embedder = Embedder()
     embedder.encoder(chunk_list=data)
     # print(embedder.encoder(chunk_list=data))
+
