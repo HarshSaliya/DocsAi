@@ -9,11 +9,11 @@ class Llm:
 
     def __init__(self):
         load_dotenv()
-        # self.client = Groq(api_key=GROQ_API_KEY)
-        self.client = OpenAI(
-            api_key=OPENAI_API_KEY,
-            base_url="https://openrouter.ai/api/v1"
-        )
+        self.client = Groq(api_key=GROQ_API_KEY)
+        # self.client = OpenAI(
+        #     api_key=OPENAI_API_KEY,
+        #     base_url="https://openrouter.ai/api/v1"
+        # )
 
     def preprocess_query(self, question: str) -> list[str]:
         """

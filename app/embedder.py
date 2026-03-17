@@ -1,13 +1,28 @@
 from sentence_transformers import SentenceTransformer
 from app.config import EMBEDDER_MODEL
+from qdrant_client.models import SparseVector
+from fastembed import SparseTextEmbedding
+
 
 class Embedder:
     def __init__(self):
         self.model = SentenceTransformer(EMBEDDER_MODEL)
+        self.sparse_model = SparseTextEmbedding(model_name="Qdrant/bm25")
 
     def encoder(self, chunk_list: list[str]) -> list:
-        vectors = self.model.encode(chunk_list)
+        vectors = self.model.encode(chunk_list, normalize_embeddings=True)
         return vectors
+    
+    # generate sparse vectors for a batch
+    def get_sparse_embeddings(self, texts: list[str]) -> list[SparseVector]:
+        embeddings = list(self.sparse_model.embed(texts))
+        return [
+            SparseVector(
+                indices=e.indices.tolist(),
+                values=e.values.tolist()
+            )
+            for e in embeddings
+        ]
 
 
 if __name__ == "__main__":
