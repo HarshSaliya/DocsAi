@@ -3,8 +3,8 @@ from app.rag_pipeline import RagPipeline
 if __name__ == "__main__":
     pipeline = RagPipeline()
 
-    # question = "tell me about bat size limit and  Lunch or tea interval  and when team can do FOLLOW-ON to other team?"
-    question = "What dividend per share did Apple pay in 2023? and in 2022"
+    question = "Which segment had the highest revenue growth in FY 2023, and what drove it?"
+    # question = "How did Apple's services revenue perform in 2023 compared to 2022?"
 
     print(f"QUESTION: {question}\n")
     

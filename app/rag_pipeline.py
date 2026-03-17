@@ -1,39 +1,61 @@
 from app.vector_store import VectorStore
 from app.llm import Llm
-from app.config import COLLECTION_NAME
+from app.config import COLLECTION_NAME, API_KEY_MODEL
+from qdrant_client.models import Prefetch, FusionQuery, Fusion, SparseVector
 
 class RagPipeline:
     def __init__(self):
-        self.vector_store = VectorStore()
+        self.dense_vectors = VectorStore()
         self.llm = Llm()
 
     def ask(self, question: str) -> str:
-        #Convert user question into vector
-        query_vector = self.vector_store.embedder.encoder(chunk_list=[question])[0]
+        # 1. Preprocess 
+        questions = self.llm.preprocess_query(question)
+        print("DEBUGGGG", question)
         
-        #Search database for relevant chunks
-        search_results = self.vector_store.client.query_points(
-            collection_name=COLLECTION_NAME, 
-            query=query_vector, 
-            limit=20,
-            score_threshold=0.75,
-            with_payload=True
-        ).points
+        # 2. Retrieve relevant chunks for ALL sub-questions
+        all_context_chunks = set()
+        
+        for q in questions:
+            # Get query vector for this sub-question
+            dense_vectors = self.dense_vectors.embedder.encoder(chunk_list=[q])[0]
+            sparse_result = list(self.dense_vectors.embedder.sparse_model.embed([q]))[0]
+            sparse_vector = SparseVector(
+                indices=sparse_result.indices.tolist(),
+                values=sparse_result.values.tolist()
+            )
+        
+            # Search using the named "dense" vector (collection uses named vectors)
+            search_results = self.dense_vectors.client.query_points(
+                collection_name=COLLECTION_NAME,
+                prefetch=[
+                    Prefetch(
+                        query=dense_vectors,
+                        using="dense",
+                        limit=20,
+                    ),
+                    Prefetch(
+                        query=sparse_vector,
+                        using="sparse",
+                        limit=20,
+                    ),
+                ],
+                query=FusionQuery(fusion=Fusion.RRF),
+                limit=15,
+                # score_threshold=0.70,
+                with_payload=True,
+            ).points
 
-        # Qdrant client already returns results sorted by score in descending order (highest score first)
-        # So we just take the first 3 results
-        top_chunks = search_results[:8]
-
-        # Combine chunks into a single context string
-        context = ""
-        for result in top_chunks:
-            print(f"Score: {result.score:.4f} | Chunk: {result.payload['text'][:100]}")
-            context += f"- {result.payload['text']}\n\n"
-            
-        print(f"--- Retrieved Context ---\n{context}\n")
+            # Add unique chunks to context pool
+            for result in search_results:
+                all_context_chunks.add(result.payload['text'])
+                print(f"Score: {result.score:.4f} | {result.payload['text'][:80]}")
 
         
-        # 4. Pass the context and the question to the LLM
-        answer = self.llm.get_answer(context=context, question=question)
+        # Combine unique chunks into a single context string
+        context = "\n\n".join([f"- {text}" for text in all_context_chunks])
         
+        # 3. Get Answer (1 API Call) - Answers all sub-questions at once
+        answer = self.llm.get_answer(context=context, question=questions)
         return answer
+
