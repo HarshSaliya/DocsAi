@@ -2,11 +2,12 @@ import re
 from app.config import FILE_PATH
 from pypdf import PdfReader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-
+from docling.document_converter import DocumentConverter
 
 class PdfProcessor:
     def __init__(self, pdf_path: str) -> None:
         self.pdf_path = pdf_path
+        self.converter = DocumentConverter()
 
     def extract_text(self):
         reader = PdfReader(self.pdf_path)
@@ -16,6 +17,11 @@ class PdfProcessor:
             if page_text:
                 text += page_text + "\n"
         return text
+        
+
+    def extract_text_docling(self):
+        result = self.converter.convert(self.pdf_path)
+        return result.document.export_to_markdown()
 
     def _clean_text(self, text: str) -> str:
         """Remove excess whitespace while preserving paragraph breaks."""
