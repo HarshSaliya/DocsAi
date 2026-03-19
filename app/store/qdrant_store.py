@@ -1,8 +1,8 @@
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, VectorParams, PointStruct, SparseVectorParams
-from v1.pdf_processor import PdfProcessor
-from v1.embedder import Embedder
-from v1.config import FILE_PATH, QDRANT_URL, COLLECTION_NAME , QDRANT_API_KEY, QDRANT_URL_CLOUD
+from app.parsers.pdf_parser import PdfProcessor
+from app.models.embedder import Embedder
+from app.core.config import FILE_PATH, QDRANT_URL, COLLECTION_NAME , QDRANT_API_KEY, QDRANT_URL_CLOUD
 
 class VectorStore:
     def __init__(self) -> None:
@@ -28,20 +28,15 @@ class VectorStore:
 
     def save_in_vector_store(self, pdf_path: str) -> None:
         BATCH_SIZE = 32
-        from v1.smart_processor import SmartChunkProcessor
-        processor = SmartChunkProcessor(pdf_path)
-        processed_chunks = processor.extract_and_process_chunks()
-        
-        # processed_chunks is a list of dicts: {"text": ..., "type": ...}
-        print(f"Total chunks to embed: {len(processed_chunks)}")
+        pdf_processor = PdfProcessor(pdf_path)
+        text = pdf_processor.extract_text_docling()
+        chunks = pdf_processor.split_into_chunks(text)
+        print(f"Total chunks to embed: {len(chunks)}")
 
-        for i in range(0, len(processed_chunks), BATCH_SIZE):
-            batch = processed_chunks[i : i + BATCH_SIZE]
-            texts = [item["text"] for item in batch]
-            types = [item["type"] for item in batch]
-            
-            dense_embeddings = self.embedder.encoder(chunk_list=texts)
-            sparse_embeddings = self.embedder.get_sparse_embeddings(texts=texts)
+        for i in range(0, len(chunks), BATCH_SIZE):
+            batch = chunks[i : i + BATCH_SIZE]
+            dense_embeddings = self.embedder.encoder(chunk_list=batch)
+            sparse_embeddings = self.embedder.get_sparse_embeddings(texts=batch)
 
             points = [
                 PointStruct(
@@ -50,10 +45,7 @@ class VectorStore:
                         "dense": dense_embeddings[j].tolist(),
                         "sparse": sparse_embeddings[j],
                     },
-                    payload={
-                        "text": texts[j],
-                        "type": types[j],
-                    },
+                    payload={"text": batch[j]},
                 )
                 for j in range(len(batch))
             ]
@@ -61,7 +53,7 @@ class VectorStore:
             self.client.upsert(collection_name=COLLECTION_NAME, points=points)
             print(f"Stored chunks {i} to {i + len(batch)}")
 
-        print(f"Successfully saved {len(processed_chunks)} chunks to Vector Store.")
+        print(f"Successfully saved {len(chunks)} chunks to Vector Store.")
 
     def close(self):
         self.client.close()

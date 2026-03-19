@@ -28,13 +28,12 @@ from qdrant_client.models import (
     VectorParams,
 )
 
-from app.config import (
-    FILE_PATH,
+from app.core.config import (
     GEMINI_API_KEY,
     QDRANT_API_KEY,
     QDRANT_URL_CLOUD,
 )
-from app.embedder import Embedder
+from app.models.embedder import Embedder
 
 
 CHUNK_SIZE: int = 500
@@ -43,6 +42,8 @@ IMAGE_MIN_PX: int = 80  # skip images smaller than this (pixels)
 COLLECTION_NAME: str = "BIIA_cricket_images"
 DENSE_VECTOR_SIZE: int = 1024
 BATCH_SIZE: int = 32
+FILE_PATH = "data/pdfs/cricket_rag_final.pdf"
+
 
 RATE_LIMIT_MAX_RETRIES: int = 5
 RATE_LIMIT_BASE_BACKOFF_S: float = 2.0  # seconds; doubles each retry
@@ -253,11 +254,6 @@ def extract(pdf_path: str, output_dir: str = "output") -> list[Document]:
 
 
 class VectorStore:
-    """
-    Manages the Qdrant collection lifecycle:
-    - Ensures the collection exists (creates it on first run).
-    - Embeds and upserts Documents in batches.
-    """
 
     def __init__(self) -> None:
         self.client = QdrantClient(url=QDRANT_URL_CLOUD, api_key=QDRANT_API_KEY)
@@ -299,10 +295,7 @@ class VectorStore:
             for j in range(len(batch_docs))
         ]
 
-    # ------------------------------------------------------------------
     # Public API
-    # ------------------------------------------------------------------
-
     def save_in_vector_store(self, pdf_path: str) -> None:
         """
         Extract, embed, and upsert all content from a PDF into Qdrant.
@@ -339,6 +332,6 @@ class VectorStore:
 if __name__ == "__main__":
     vector_store = VectorStore()
     try:
-        vector_store.save_in_vector_store("data/pdfs/cricket_rag_final.pdf")
+        vector_store.save_in_vector_store(FILE_PATH)
     finally:
         vector_store.close()

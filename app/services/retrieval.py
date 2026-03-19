@@ -1,6 +1,6 @@
-from v1.vector_store import VectorStore
-from v1.llm import Llm
-from v1.config import COLLECTION_NAME, API_KEY_MODEL
+from app.store.qdrant_store import VectorStore
+from app.llm import Llm
+from app.core.config import COLLECTION_NAME, API_KEY_MODEL
 from qdrant_client.models import Prefetch, FusionQuery, Fusion, SparseVector
 
 class RagPipeline:
@@ -32,12 +32,12 @@ class RagPipeline:
                     Prefetch(
                         query=dense_vectors,
                         using="dense",
-                        limit=20,
+                        limit=5,
                     ),
                     Prefetch(
                         query=sparse_vector,
                         using="sparse",
-                        limit=20,
+                        limit=5,
                     ),
                 ],
                 query=FusionQuery(fusion=Fusion.RRF),

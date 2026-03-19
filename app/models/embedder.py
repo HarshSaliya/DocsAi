@@ -1,5 +1,5 @@
 from sentence_transformers import SentenceTransformer
-from app.config import EMBEDDER_MODEL , SPARSE_MODEL
+from app.core.config import EMBEDDER_MODEL , SPARSE_MODEL
 from qdrant_client.models import SparseVector
 from fastembed import SparseTextEmbedding
 

@@ -1,4 +1,4 @@
-from app.rag_pipeline import RagPipeline
+from app.services.retrieval import RagPipeline
 
 if __name__ == "__main__":
     pipeline = RagPipeline()

@@ -1,5 +1,5 @@
 import re
-from app.config import FILE_PATH
+from app.core.config import FILE_PATH
 from pypdf import PdfReader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from docling.document_converter import DocumentConverter
