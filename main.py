@@ -3,8 +3,8 @@ from app.rag_pipeline import RagPipeline
 if __name__ == "__main__":
     pipeline = RagPipeline()
 
-    question = "metrics for January, February, and March, including data on users, revenue, and orders."
-    # question = "How did Apple's services revenue perform in 2023 compared to 2022?"
+    # question = "Looking at the bar chart on Page 10, which player has the lowest runs and approximately how many runs did they score? Also which color represents Pakistan players?"
+    question = "virat kohli in whcih year win  orange cap ? how many runs ? second top score name also give"
 
     print(f"QUESTION: {question}\n")
     

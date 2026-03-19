@@ -2,7 +2,7 @@ import os
 from dotenv import load_dotenv
 from groq import Groq
 from openai import OpenAI
-from app.config import GROQ_API_KEY ,OPENAI_API_KEY, API_KEY_MODEL
+from app.config import GROQ_API_KEY , API_KEY_MODEL
 
 
 class Llm:

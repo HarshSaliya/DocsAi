@@ -9,19 +9,21 @@ class PdfProcessor:
         self.pdf_path = pdf_path
         self.converter = DocumentConverter()
 
-    def extract_text(self):
-        reader = PdfReader(self.pdf_path)
-        text = ""
-        for page in reader.pages:
-            page_text = page.extract_text()
-            if page_text:
-                text += page_text + "\n"
-        return text
+    # def extract_text(self):
+    #     reader = PdfReader(self.pdf_path)
+    #     text = ""
+    #     for page in reader.pages:
+    #         page_text = page.extract_text()
+    #         if page_text:
+    #             text += page_text + "\n"
+    #     return text
         
 
     def extract_text_docling(self):
         result = self.converter.convert(self.pdf_path)
-        return result.document.export_to_markdown()
+        data = result.document.export_to_markdown()
+        print("DEBUG:::", data)
+        return data
 
     def _clean_text(self, text: str) -> str:
         """Remove excess whitespace while preserving paragraph breaks."""
@@ -60,7 +62,7 @@ class PdfProcessor:
 
 if __name__ == "__main__":
     pdf_processor = PdfProcessor(FILE_PATH)
-    text = pdf_processor.extract_text()
+    text = pdf_processor.extract_text_docling()
     chunks = pdf_processor.split_into_chunks(text)
     print(f"Total chunks: {len(chunks)}\n")
     for i, chunk in enumerate(chunks[:5], start=1):

@@ -32,12 +32,12 @@ class RagPipeline:
                     Prefetch(
                         query=dense_vectors,
                         using="dense",
-                        limit=20,
+                        limit=5,
                     ),
                     Prefetch(
                         query=sparse_vector,
                         using="sparse",
-                        limit=20,
+                        limit=5,
                     ),
                 ],
                 query=FusionQuery(fusion=Fusion.RRF),
@@ -49,7 +49,7 @@ class RagPipeline:
             # Add unique chunks to context pool
             for result in search_results:
                 all_context_chunks.add(result.payload['text'])
-                print(f"Score: {result.score:.4f} | {result.payload['text'][:80]}")
+                # print(f"Score: {result.score:.4f} | {result.payload['text'][:80]}")
 
         
         # Combine unique chunks into a single context string

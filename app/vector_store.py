@@ -29,7 +29,7 @@ class VectorStore:
     def save_in_vector_store(self, pdf_path: str) -> None:
         BATCH_SIZE = 32
         pdf_processor = PdfProcessor(pdf_path)
-        text = pdf_processor.extract_text()
+        text = pdf_processor.extract_text_docling()
         chunks = pdf_processor.split_into_chunks(text)
         print(f"Total chunks to embed: {len(chunks)}")
 
