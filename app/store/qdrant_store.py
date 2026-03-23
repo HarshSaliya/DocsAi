@@ -2,13 +2,13 @@ from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, VectorParams, PointStruct, SparseVectorParams
 from app.parsers.pdf_parser import PdfProcessor
 from app.models.embedder import Embedder
-from app.core.config import FILE_PATH, QDRANT_URL, COLLECTION_NAME , QDRANT_API_KEY, QDRANT_URL_CLOUD
+from app.core.config import FILE_PATH, COLLECTION_NAME , QDRANT_API_KEY, QDRANT_URL_CLOUD
 
 class VectorStore:
     def __init__(self) -> None:
         # self.client = QdrantClient(url=QDRANT_URL)
         print("this const is calling.........")
-        self.client = QdrantClient(url=QDRANT_URL_CLOUD, api_key=QDRANT_API_KEY)
+        self.client = QdrantClient(url=QDRANT_URL_CLOUD, api_key=QDRANT_API_KEY, timeout=60)
         self.embedder = Embedder()
         self._ensure_collection_exists()
         print("$$$$$$$$$$$$$$$$$$$$4", self.client)
