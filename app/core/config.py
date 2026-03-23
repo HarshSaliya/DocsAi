@@ -22,5 +22,4 @@ SPARSE_MODEL = "Qdrant/bm25"
 # API_KEY_MODEL="meta-llama/llama-3-8b-instruct"
 API_KEY_MODEL="llama-3.3-70b-versatile"
 
-
-# print("HERE is Some data :::", GROQ_API_KEY)
+# print("HERE is Some data :::", QDRANT_URL_CLOUD)
