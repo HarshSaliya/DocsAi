@@ -1,13 +1,15 @@
 import re
 from app.core.config import FILE_PATH
-from pypdf import PdfReader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from docling.document_converter import DocumentConverter
 
 class PdfProcessor:
+    file_type = "pdf"
+
     def __init__(self, pdf_path: str) -> None:
         self.pdf_path = pdf_path
         self.converter = DocumentConverter()
+
 
     # def extract_text(self):
     #     reader = PdfReader(self.pdf_path)
@@ -58,12 +60,15 @@ class PdfProcessor:
         )
         
         return text_splitter.split_text(text)
+    
+    def to_chunks(self) -> list[str]:
+        text = self.extract_text_docling()
+        return self.split_into_chunks(text)
 
 
 if __name__ == "__main__":
     pdf_processor = PdfProcessor(FILE_PATH)
-    text = pdf_processor.extract_text_docling()
-    chunks = pdf_processor.split_into_chunks(text)
+    chunks = pdf_processor.to_chunks()
     print(f"Total chunks: {len(chunks)}\n")
     for i, chunk in enumerate(chunks[:5], start=1):
         print(f"--- Chunk {i} (length: {len(chunk)}) ---")
