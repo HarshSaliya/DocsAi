@@ -1,11 +1,11 @@
 from app.store.qdrant_store import VectorStore
 from app.llm import Llm
-from app.core.config import COLLECTION_NAME, API_KEY_MODEL
+from app.core.config import COLLECTION_NAME
 from qdrant_client.models import Prefetch, FusionQuery, Fusion, SparseVector
 
 class RagPipeline:
-    def __init__(self):
-        self.dense_vectors = VectorStore()
+    def __init__(self, vector_store: VectorStore | None = None):
+        self.vector_store = vector_store or VectorStore()
         self.llm = Llm()
 
     def ask(self, question: str) -> str:
@@ -18,15 +18,15 @@ class RagPipeline:
         
         for q in questions:
             # Get query vector for this sub-question
-            dense_vectors = self.dense_vectors.embedder.encoder(chunk_list=[q])[0]
-            sparse_result = list(self.dense_vectors.embedder.sparse_model.embed([q]))[0]
+            dense_vectors = self.vector_store.embedder.encoder(chunk_list=[q])[0]
+            sparse_result = list(self.vector_store.embedder.sparse_model.embed([q]))[0]
             sparse_vector = SparseVector(
                 indices=sparse_result.indices.tolist(),
                 values=sparse_result.values.tolist()
             )
         
             # Search using the named "dense" vector (collection uses named vectors)
-            search_results = self.dense_vectors.client.query_points(
+            search_results = self.vector_store.client.query_points(
                 collection_name=COLLECTION_NAME,
                 prefetch=[
                     Prefetch(
@@ -49,7 +49,7 @@ class RagPipeline:
             # Add unique chunks to context pool
             for result in search_results:
                 all_context_chunks.add(result.payload['text'])
-                # print(f"Score: {result.score:.4f} | {result.payload['text'][:80]}")
+                print(f"Score: {result.score:.4f} | {result.payload['text'][:80]}")
 
         
         # Combine unique chunks into a single context string
@@ -58,4 +58,3 @@ class RagPipeline:
         # 3. Get Answer (1 API Call) - Answers all sub-questions at once
         answer = self.llm.get_answer(context=context, question=questions)
         return answer
-
