@@ -58,7 +58,7 @@ class VectorStore:
             logger.warning(f"No non-empty chunks found for {source_file}. Skipping vector store save.")
             return
 
-        BATCH_SIZE = 32
+        BATCH_SIZE = 50
         for i in range(0, len(prepared_chunks), BATCH_SIZE):
             batch = prepared_chunks[i : i + BATCH_SIZE]
             batch_texts = [item["text"] for item in batch]

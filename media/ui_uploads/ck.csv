@@ -1,0 +1,606 @@
+Unnamed: 0,Scorecard,Team 1,Team 2,Margin,Ground,Match Date,Winner,Host_Country,Venue_Team1,Venue_Team2,Innings_Team1,Innings_Team2
+0,ODI # 1,Australia,England,Winner2ndInning,Melbourne,"Jan 5, 1971",Australia,Australia,Home,Away,Second,First
+1,ODI # 2,England,Australia,Winner2ndInning,Manchester,"Aug 24, 1972",England,England,Home,Away,Second,First
+2,ODI # 3,England,Australia,Winner2ndInning,Lord's,"Aug 26, 1972",Australia,England,Home,Away,First,Second
+3,ODI # 4,England,Australia,Winner2ndInning,Birmingham,"Aug 28, 1972",England,England,Home,Away,Second,First
+4,ODI # 5,New Zealand,Pakistan,Winner1stInning,Christchurch,"Feb 11, 1973",New Zealand,New Zealand,Home,Away,First,Second
+5,ODI # 6,England,New Zealand,Winner2ndInning,Swansea,"Jul 18, 1973",England,England,Home,Away,Second,First
+6,ODI # 8,England,West Indies,Winner2ndInning,Leeds,"Sep 5, 1973",England,England,Home,Away,Second,First
+7,ODI # 9,England,West Indies,Winner2ndInning,The Oval,"Sep 7, 1973",West Indies,England,Home,Away,First,Second
+8,ODI # 10,New Zealand,Australia,Winner2ndInning,Dunedin,"Mar 30, 1974",Australia,New Zealand,Home,Away,First,Second
+9,ODI # 11,New Zealand,Australia,Winner1stInning,Christchurch,"Mar 31, 1974",Australia,New Zealand,Home,Away,Second,First
+10,ODI # 12,England,India,Winner2ndInning,Leeds,"Jul 13, 1974",England,England,Home,Away,Second,First
+11,ODI # 13,England,India,Winner2ndInning,The Oval,"Jul 15-16, 1974",England,England,Home,Away,Second,First
+12,ODI # 14,England,Pakistan,Winner2ndInning,Nottingham,"Aug 31, 1974",Pakistan,England,Home,Away,First,Second
+13,ODI # 15,England,Pakistan,Winner2ndInning,Birmingham,"Sep 3, 1974",Pakistan,England,Home,Away,First,Second
+14,ODI # 16,Australia,England,Winner2ndInning,Melbourne,"Jan 1, 1975",England,Australia,Home,Away,First,Second
+15,ODI # 19,England,India,Winner1stInning,Lord's,"Jun 7, 1975",England,England,Home,Away,First,Second
+16,ODI # 20,East Africa,New Zealand,Winner1stInning,Birmingham,"Jun 7, 1975",New Zealand,England,Neutral,Neutral,Second,First
+17,ODI # 21,Australia,Pakistan,Winner1stInning,Leeds,"Jun 7, 1975",Australia,England,Neutral,Neutral,First,Second
+18,ODI # 22,Sri Lanka,West Indies,Winner2ndInning,Manchester,"Jun 7, 1975",West Indies,England,Neutral,Neutral,First,Second
+19,ODI # 23,England,New Zealand,Winner1stInning,Nottingham,"Jun 11, 1975",England,England,Home,Away,First,Second
+20,ODI # 24,East Africa,India,Winner2ndInning,Leeds,"Jun 11, 1975",India,England,Neutral,Neutral,First,Second
+21,ODI # 25,Australia,Sri Lanka,Winner1stInning,The Oval,"Jun 11, 1975",Australia,England,Neutral,Neutral,First,Second
+22,ODI # 26,Pakistan,West Indies,Winner2ndInning,Birmingham,"Jun 11, 1975",West Indies,England,Neutral,Neutral,First,Second
+23,ODI # 27,England,East Africa,Winner1stInning,Birmingham,"Jun 14, 1975",England,England,Home,Away,First,Second
+24,ODI # 28,India,New Zealand,Winner2ndInning,Manchester,"Jun 14, 1975",New Zealand,England,Neutral,Neutral,First,Second
+25,ODI # 29,Australia,West Indies,Winner2ndInning,The Oval,"Jun 14, 1975",West Indies,England,Neutral,Neutral,First,Second
+26,ODI # 30,Pakistan,Sri Lanka,Winner1stInning,Nottingham,"Jun 14, 1975",Pakistan,England,Neutral,Neutral,First,Second
+27,ODI # 31,England,Australia,Winner2ndInning,Leeds,"Jun 18, 1975",Australia,England,Home,Away,First,Second
+28,ODI # 32,New Zealand,West Indies,Winner2ndInning,The Oval,"Jun 18, 1975",West Indies,England,Neutral,Neutral,First,Second
+29,ODI # 33,Australia,West Indies,Winner1stInning,Lord's,"Jun 21, 1975",West Indies,England,Neutral,Neutral,Second,First
+30,ODI # 34,Australia,West Indies,Winner2ndInning,Adelaide,"Dec 20, 1975",Australia,Australia,Home,Away,Second,First
+31,ODI # 35,New Zealand,India,Winner2ndInning,Christchurch,"Feb 21, 1976",New Zealand,New Zealand,Home,Away,Second,First
+32,ODI # 36,New Zealand,India,Winner1stInning,Auckland,"Feb 22, 1976",New Zealand,New Zealand,Home,Away,First,Second
+33,ODI # 37,England,West Indies,Winner2ndInning,Scarborough,"Aug 26, 1976",West Indies,England,Home,Away,First,Second
+34,ODI # 38,England,West Indies,Winner1stInning,Lord's,"Aug 28-29, 1976",West Indies,England,Home,Away,Second,First
+35,ODI # 39,England,West Indies,Winner1stInning,Birmingham,"Aug 30-31, 1976",West Indies,England,Home,Away,Second,First
+36,ODI # 40,Pakistan,New Zealand,Winner1stInning,Sialkot,"Oct 16, 1976",New Zealand,Pakistan,Home,Away,Second,First
+37,ODI # 41,West Indies,Pakistan,Winner2ndInning,Albion,"Mar 16, 1977",West Indies,West Indies,Home,Away,Second,First
+38,ODI # 42,England,Australia,Winner2ndInning,Manchester,"Jun 2, 1977",England,England,Home,Away,Second,First
+39,ODI # 43,England,Australia,Winner1stInning,Birmingham,"Jun 4, 1977",England,England,Home,Away,First,Second
+40,ODI # 44,England,Australia,Winner2ndInning,The Oval,"Jun 6, 1977",Australia,England,Home,Away,First,Second
+41,ODI # 45,Pakistan,England,Winner2ndInning,Sahiwal,"Dec 23, 1977",England,Pakistan,Home,Away,First,Second
+42,ODI # 46,Pakistan,England,Winner2ndInning,Sialkot,"Dec 30, 1977",England,Pakistan,Home,Away,First,Second
+43,ODI # 47,Pakistan,England,Winner1stInning,Lahore,"Jan 13, 1978",Pakistan,Pakistan,Home,Away,First,Second
+44,ODI # 48,West Indies,Australia,Winner1stInning,St John's,"Feb 22, 1978",West Indies,West Indies,Home,Away,First,Second
+45,ODI # 49,West Indies,Australia,Winner2ndInning,Castries,"Apr 12, 1978",Australia,West Indies,Home,Away,First,Second
+46,ODI # 50,England,Pakistan,Winner1stInning,Manchester,"May 24-25, 1978",England,England,Home,Away,First,Second
+47,ODI # 51,England,Pakistan,Winner1stInning,The Oval,"May 26, 1978",England,England,Home,Away,First,Second
+48,ODI # 52,England,New Zealand,Winner1stInning,Scarborough,"Jul 15, 1978",England,England,Home,Away,First,Second
+49,ODI # 53,England,New Zealand,Winner1stInning,Manchester,"Jul 17, 1978",England,England,Home,Away,First,Second
+50,ODI # 54,Pakistan,India,Winner1stInning,Quetta,"Oct 1, 1978",India,Pakistan,Home,Away,Second,First
+51,ODI # 55,Pakistan,India,Winner2ndInning,Sialkot,"Oct 13, 1978",Pakistan,Pakistan,Home,Away,Second,First
+53,ODI # 58,Australia,England,Winner2ndInning,Melbourne,"Jan 24, 1979",England,Australia,Home,Away,First,Second
+54,ODI # 59,Australia,England,Winner2ndInning,Melbourne,"Feb 4, 1979",Australia,Australia,Home,Away,Second,First
+55,ODI # 60,Australia,England,Winner2ndInning,Melbourne,"Feb 7, 1979",Australia,Australia,Home,Away,Second,First
+56,ODI # 61,India,West Indies,Winner2ndInning,Birmingham,"Jun 9, 1979",West Indies,England,Neutral,Neutral,First,Second
+57,ODI # 62,New Zealand,Sri Lanka,Winner2ndInning,Nottingham,"Jun 9, 1979",New Zealand,England,Neutral,Neutral,Second,First
+58,ODI # 63,England,Australia,Winner2ndInning,Lord's,"Jun 9, 1979",England,England,Home,Away,Second,First
+59,ODI # 64,Canada,Pakistan,Winner2ndInning,Leeds,"Jun 9, 1979",Pakistan,England,Neutral,Neutral,First,Second
+60,ODI # 65,India,New Zealand,Winner2ndInning,Leeds,"Jun 13, 1979",New Zealand,England,Neutral,Neutral,First,Second
+61,ODI # 66,Australia,Pakistan,Winner1stInning,Nottingham,"Jun 13-14, 1979",Pakistan,England,Neutral,Neutral,Second,First
+62,ODI # 67,England,Canada,Winner2ndInning,Manchester,"Jun 13-14, 1979",England,England,Home,Away,Second,First
+63,ODI # 68,India,Sri Lanka,Winner1stInning,Manchester,"Jun 16-18, 1979",Sri Lanka,England,Neutral,Neutral,Second,First
+64,ODI # 69,New Zealand,West Indies,Winner1stInning,Nottingham,"Jun 16, 1979",West Indies,England,Neutral,Neutral,Second,First
+65,ODI # 70,Australia,Canada,Winner2ndInning,Birmingham,"Jun 16, 1979",Australia,England,Neutral,Neutral,Second,First
+66,ODI # 71,England,Pakistan,Winner1stInning,Leeds,"Jun 16, 1979",England,England,Home,Away,First,Second
+67,ODI # 72,England,New Zealand,Winner1stInning,Manchester,"Jun 20, 1979",England,England,Home,Away,First,Second
+68,ODI # 73,Pakistan,West Indies,Winner1stInning,The Oval,"Jun 20, 1979",West Indies,England,Neutral,Neutral,Second,First
+69,ODI # 74,England,West Indies,Winner1stInning,Lord's,"Jun 23, 1979",West Indies,England,Home,Away,Second,First
+70,ODI # 75,Australia,West Indies,Winner2ndInning,Sydney,"Nov 27, 1979",Australia,Australia,Home,Away,Second,First
+71,ODI # 76,England,West Indies,Winner1stInning,Sydney,"Nov 28, 1979",England,Australia,Neutral,Neutral,First,Second
+72,ODI # 77,Australia,England,Winner2ndInning,Melbourne,"Dec 8, 1979",England,Australia,Home,Away,First,Second
+73,ODI # 78,Australia,West Indies,Winner1stInning,Melbourne,"Dec 9, 1979",West Indies,Australia,Home,Away,Second,First
+74,ODI # 79,Australia,England,Winner1stInning,Sydney,"Dec 11, 1979",England,Australia,Home,Away,Second,First
+75,ODI # 80,Australia,West Indies,Winner1stInning,Sydney,"Dec 21, 1979",Australia,Australia,Home,Away,First,Second
+76,ODI # 81,England,West Indies,Winner2ndInning,Brisbane,"Dec 23, 1979",West Indies,Australia,Neutral,Neutral,First,Second
+77,ODI # 82,Australia,England,Winner2ndInning,Sydney,"Dec 26, 1979",England,Australia,Home,Away,First,Second
+78,ODI # 83,Australia,England,Winner2ndInning,Sydney,"Jan 14, 1980",England,Australia,Home,Away,First,Second
+79,ODI # 84,England,West Indies,Winner1stInning,Adelaide,"Jan 16, 1980",West Indies,Australia,Neutral,Neutral,Second,First
+80,ODI # 85,Australia,West Indies,Winner1stInning,Sydney,"Jan 18, 1980",Australia,Australia,Home,Away,First,Second
+81,ODI # 86,England,West Indies,Winner1stInning,Melbourne,"Jan 20, 1980",West Indies,Australia,Neutral,Neutral,Second,First
+82,ODI # 87,England,West Indies,Winner2ndInning,Sydney,"Jan 22, 1980",West Indies,Australia,Neutral,Neutral,First,Second
+83,ODI # 88,New Zealand,West Indies,Winner2ndInning,Christchurch,"Feb 6, 1980",New Zealand,New Zealand,Home,Away,Second,First
+84,ODI # 89,England,West Indies,Winner1stInning,Leeds,"May 28-29, 1980",West Indies,England,Home,Away,Second,First
+85,ODI # 90,England,West Indies,Winner2ndInning,Lord's,"May 30, 1980",England,England,Home,Away,Second,First
+86,ODI # 91,England,Australia,Winner1stInning,The Oval,"Aug 20, 1980",England,England,Home,Away,First,Second
+87,ODI # 92,England,Australia,Winner1stInning,Birmingham,"Aug 22, 1980",England,England,Home,Away,First,Second
+88,ODI # 93,Pakistan,West Indies,Winner2ndInning,Karachi,"Nov 21, 1980",West Indies,Pakistan,Home,Away,First,Second
+89,ODI # 94,Australia,New Zealand,Winner2ndInning,Adelaide,"Nov 23, 1980",New Zealand,Australia,Home,Away,First,Second
+90,ODI # 95,Australia,New Zealand,Winner1stInning,Sydney,"Nov 25, 1980",Australia,Australia,Home,Away,First,Second
+91,ODI # 96,Pakistan,West Indies,Winner2ndInning,Sialkot,"Dec 5, 1980",West Indies,Pakistan,Home,Away,First,Second
+92,ODI # 97,Australia,India,Winner1stInning,Melbourne,"Dec 6, 1980",India,Australia,Home,Away,Second,First
+93,ODI # 98,Australia,New Zealand,Winner2ndInning,Melbourne,"Dec 7, 1980",Australia,Australia,Home,Away,Second,First
+94,ODI # 99,India,New Zealand,Winner1stInning,Perth,"Dec 9, 1980",India,Australia,Neutral,Neutral,First,Second
+95,ODI # 100,Australia,India,Winner2ndInning,Sydney,"Dec 18, 1980",Australia,Australia,Home,Away,Second,First
+96,ODI # 101,Pakistan,West Indies,Winner1stInning,Lahore,"Dec 19, 1980",West Indies,Pakistan,Home,Away,Second,First
+97,ODI # 102,India,New Zealand,Winner2ndInning,Brisbane,"Dec 21, 1980",New Zealand,Australia,Neutral,Neutral,First,Second
+98,ODI # 103,India,New Zealand,Winner1stInning,Adelaide,"Dec 23, 1980",India,Australia,Neutral,Neutral,First,Second
+99,ODI # 104,Australia,India,Winner2ndInning,Sydney,"Jan 8, 1981",Australia,Australia,Home,Away,Second,First
+100,ODI # 105,India,New Zealand,Winner2ndInning,Melbourne,"Jan 10, 1981",New Zealand,Australia,Neutral,Neutral,First,Second
+101,ODI # 106,Australia,India,Winner2ndInning,Melbourne,"Jan 11, 1981",Australia,Australia,Home,Away,Second,First
+102,ODI # 107,Australia,New Zealand,Winner1stInning,Sydney,"Jan 13, 1981",New Zealand,Australia,Home,Away,Second,First
+103,ODI # 108,Australia,India,Winner1stInning,Sydney,"Jan 15, 1981",Australia,Australia,Home,Away,First,Second
+104,ODI # 109,India,New Zealand,Winner1stInning,Brisbane,"Jan 18, 1981",New Zealand,Australia,Neutral,Neutral,Second,First
+105,ODI # 111,Australia,New Zealand,Winner1stInning,Sydney,"Jan 29, 1981",New Zealand,Australia,Home,Away,Second,First
+106,ODI # 112,Australia,New Zealand,Winner2ndInning,Melbourne,"Jan 31, 1981",Australia,Australia,Home,Away,Second,First
+107,ODI # 113,Australia,New Zealand,Winner1stInning,Melbourne,"Feb 1, 1981",Australia,Australia,Home,Away,First,Second
+108,ODI # 114,Australia,New Zealand,Winner2ndInning,Sydney,"Feb 3, 1981",Australia,Australia,Home,Away,Second,First
+109,ODI # 115,West Indies,England,Winner1stInning,Kingstown,"Feb 4, 1981",West Indies,West Indies,Home,Away,First,Second
+110,ODI # 116,New Zealand,India,Winner1stInning,Auckland,"Feb 14, 1981",New Zealand,New Zealand,Home,Away,First,Second
+111,ODI # 117,New Zealand,India,Winner1stInning,Hamilton,"Feb 15, 1981",New Zealand,New Zealand,Home,Away,First,Second
+112,ODI # 118,West Indies,England,Winner2ndInning,Albion,"Feb 26, 1981",West Indies,West Indies,Home,Away,Second,First
+113,ODI # 119,England,Australia,Winner2ndInning,Lord's,"Jun 4, 1981",England,England,Home,Away,Second,First
+114,ODI # 120,England,Australia,Winner1stInning,Birmingham,"Jun 6, 1981",Australia,England,Home,Away,Second,First
+115,ODI # 121,England,Australia,Winner1stInning,Leeds,"Jun 8, 1981",Australia,England,Home,Away,Second,First
+116,ODI # 122,Pakistan,West Indies,Winner1stInning,Melbourne,"Nov 21, 1981",West Indies,Australia,Neutral,Neutral,Second,First
+117,ODI # 123,Australia,Pakistan,Winner2ndInning,Melbourne,"Nov 22, 1981",Pakistan,Australia,Home,Away,First,Second
+118,ODI # 124,Australia,West Indies,Winner2ndInning,Sydney,"Nov 24, 1981",Australia,Australia,Home,Away,Second,First
+119,ODI # 125,India,England,Winner2ndInning,Ahmedabad,"Nov 25, 1981",England,India,Home,Away,First,Second
+120,ODI # 126,Pakistan,West Indies,Winner1stInning,Adelaide,"Dec 5, 1981",Pakistan,Australia,Neutral,Neutral,First,Second
+121,ODI # 127,Australia,Pakistan,Winner1stInning,Adelaide,"Dec 6, 1981",Australia,Australia,Home,Away,First,Second
+122,ODI # 128,Australia,Pakistan,Winner2ndInning,Sydney,"Dec 17, 1981",Pakistan,Australia,Home,Away,First,Second
+123,ODI # 129,Pakistan,West Indies,Winner2ndInning,Perth,"Dec 19, 1981",West Indies,Australia,Neutral,Neutral,First,Second
+124,ODI # 130,Australia,West Indies,Winner2ndInning,Perth,"Dec 20, 1981",West Indies,Australia,Home,Away,First,Second
+125,ODI # 131,India,England,Winner2ndInning,Jalandhar,"Dec 20, 1981",India,India,Home,Away,Second,First
+126,ODI # 132,Australia,Pakistan,Winner1stInning,Melbourne,"Jan 9, 1982",Pakistan,Australia,Home,Away,Second,First
+127,ODI # 133,Australia,West Indies,Winner2ndInning,Melbourne,"Jan 10, 1982",West Indies,Australia,Home,Away,First,Second
+128,ODI # 134,Pakistan,West Indies,Winner2ndInning,Sydney,"Jan 12, 1982",West Indies,Australia,Neutral,Neutral,First,Second
+129,ODI # 135,Australia,Pakistan,Winner1stInning,Sydney,"Jan 14, 1982",Australia,Australia,Home,Away,First,Second
+130,ODI # 136,Pakistan,West Indies,Winner2ndInning,Brisbane,"Jan 16, 1982",West Indies,Australia,Neutral,Neutral,First,Second
+131,ODI # 137,Australia,West Indies,Winner2ndInning,Brisbane,"Jan 17, 1982",West Indies,Australia,Home,Away,First,Second
+132,ODI # 138,Australia,West Indies,Winner1stInning,Sydney,"Jan 19, 1982",Australia,Australia,Home,Away,First,Second
+133,ODI # 139,Australia,West Indies,Winner1stInning,Melbourne,"Jan 23, 1982",West Indies,Australia,Home,Away,Second,First
+134,ODI # 140,Australia,West Indies,Winner1stInning,Melbourne,"Jan 24, 1982",West Indies,Australia,Home,Away,Second,First
+135,ODI # 141,Australia,West Indies,Winner1stInning,Sydney,"Jan 26, 1982",Australia,Australia,Home,Away,First,Second
+136,ODI # 142,Australia,West Indies,Winner1stInning,Sydney,"Jan 27, 1982",West Indies,Australia,Home,Away,Second,First
+137,ODI # 143,India,England,Winner2ndInning,Cuttack,"Jan 27, 1982",India,India,Home,Away,Second,First
+138,ODI # 144,New Zealand,Australia,Winner1stInning,Auckland,"Feb 13, 1982",New Zealand,New Zealand,Home,Away,First,Second
+139,ODI # 145,Sri Lanka,England,Winner1stInning,Colombo,"Feb 13, 1982",England,Sri Lanka,Home,Away,Second,First
+140,ODI # 146,Sri Lanka,England,Winner1stInning,Colombo,"Feb 14, 1982",Sri Lanka,Sri Lanka,Home,Away,First,Second
+141,ODI # 147,New Zealand,Australia,Winner2ndInning,Dunedin,"Feb 17, 1982",Australia,New Zealand,Home,Away,First,Second
+142,ODI # 148,New Zealand,Australia,Winner2ndInning,Wellington,"Feb 20, 1982",Australia,New Zealand,Home,Away,First,Second
+143,ODI # 149,Pakistan,Sri Lanka,Winner2ndInning,Karachi,"Mar 12, 1982",Pakistan,Pakistan,Home,Away,Second,First
+144,ODI # 150,Pakistan,Sri Lanka,Winner1stInning,Lahore,"Mar 29, 1982",Sri Lanka,Pakistan,Home,Away,Second,First
+145,ODI # 151,Pakistan,Sri Lanka,Winner2ndInning,Karachi,"Mar 31, 1982",Pakistan,Pakistan,Home,Away,Second,First
+146,ODI # 152,England,India,Winner2ndInning,Leeds,"Jun 2, 1982",England,England,Home,Away,Second,First
+147,ODI # 153,England,India,Winner1stInning,The Oval,"Jun 4, 1982",England,England,Home,Away,First,Second
+148,ODI # 154,England,Pakistan,Winner2ndInning,Nottingham,"Jul 17, 1982",England,England,Home,Away,Second,First
+149,ODI # 155,England,Pakistan,Winner1stInning,Manchester,"Jul 19, 1982",England,England,Home,Away,First,Second
+150,ODI # 156,India,Sri Lanka,Winner1stInning,Amritsar,"Sep 12, 1982",India,India,Home,Away,First,Second
+151,ODI # 157,India,Sri Lanka,Winner2ndInning,Delhi,"Sep 15, 1982",India,India,Home,Away,Second,First
+152,ODI # 158,Pakistan,Australia,Winner1stInning,Hyderabad,"Sep 20, 1982",Pakistan,India,Neutral,Neutral,First,Second
+153,ODI # 159,India,Sri Lanka,Winner2ndInning,Bengaluru,"Sep 26, 1982",India,India,Home,Away,Second,First
+154,ODI # 160,Pakistan,Australia,Winner1stInning,Lahore,"Oct 8, 1982",Pakistan,Pakistan,Home,Away,First,Second
+155,ODI # 162,Pakistan,India,Winner1stInning,Gujranwala,"Dec 3, 1982",Pakistan,Pakistan,Home,Away,First,Second
+156,ODI # 163,Pakistan,India,Winner1stInning,Multan,"Dec 17, 1982",Pakistan,Pakistan,Home,Away,First,Second
+157,ODI # 164,Pakistan,India,Winner1stInning,Lahore,"Dec 31, 1982",India,Pakistan,Home,Away,Second,First
+158,ODI # 165,Australia,New Zealand,Winner2ndInning,Melbourne,"Jan 9, 1983",Australia,Australia,Home,Away,Second,First
+159,ODI # 166,Australia,England,Winner1stInning,Sydney,"Jan 11, 1983",Australia,Australia,Home,Away,First,Second
+160,ODI # 167,England,New Zealand,Winner1stInning,Melbourne,"Jan 13, 1983",New Zealand,Australia,Neutral,Neutral,Second,First
+161,ODI # 168,England,New Zealand,Winner1stInning,Brisbane,"Jan 15, 1983",England,Australia,Neutral,Neutral,First,Second
+162,ODI # 169,Australia,England,Winner2ndInning,Brisbane,"Jan 16, 1983",Australia,Australia,Home,Away,Second,First
+163,ODI # 170,Australia,New Zealand,Winner1stInning,Sydney,"Jan 18, 1983",New Zealand,Australia,Home,Away,Second,First
+164,ODI # 171,England,New Zealand,Winner2ndInning,Sydney,"Jan 20, 1983",England,Australia,Neutral,Neutral,Second,First
+165,ODI # 172,Pakistan,India,Winner2ndInning,Karachi,"Jan 21, 1983",Pakistan,Pakistan,Home,Away,Second,First
+166,ODI # 173,Australia,New Zealand,Winner1stInning,Melbourne,"Jan 22, 1983",New Zealand,Australia,Home,Away,Second,First
+167,ODI # 174,Australia,England,Winner2ndInning,Melbourne,"Jan 23, 1983",Australia,Australia,Home,Away,Second,First
+168,ODI # 175,Australia,England,Winner1stInning,Sydney,"Jan 26, 1983",England,Australia,Home,Away,Second,First
+169,ODI # 176,England,New Zealand,Winner2ndInning,Adelaide,"Jan 29, 1983",New Zealand,Australia,Neutral,Neutral,First,Second
+170,ODI # 177,Australia,England,Winner1stInning,Adelaide,"Jan 30, 1983",England,Australia,Home,Away,Second,First
+171,ODI # 178,Australia,New Zealand,Winner1stInning,Adelaide,"Jan 31, 1983",New Zealand,Australia,Home,Away,Second,First
+172,ODI # 179,England,New Zealand,Winner2ndInning,Perth,"Feb 5, 1983",New Zealand,Australia,Neutral,Neutral,First,Second
+173,ODI # 180,Australia,New Zealand,Winner1stInning,Perth,"Feb 6, 1983",Australia,Australia,Home,Away,First,Second
+174,ODI # 181,Australia,New Zealand,Winner2ndInning,Sydney,"Feb 9, 1983",Australia,Australia,Home,Away,Second,First
+175,ODI # 182,Australia,New Zealand,Winner1stInning,Melbourne,"Feb 13, 1983",Australia,Australia,Home,Away,First,Second
+176,ODI # 183,New Zealand,England,Winner2ndInning,Auckland,"Feb 19, 1983",New Zealand,New Zealand,Home,Away,Second,First
+177,ODI # 184,New Zealand,England,Winner1stInning,Wellington,"Feb 23, 1983",New Zealand,New Zealand,Home,Away,First,Second
+178,ODI # 185,New Zealand,England,Winner1stInning,Christchurch,"Feb 26, 1983",New Zealand,New Zealand,Home,Away,First,Second
+179,ODI # 186,New Zealand,Sri Lanka,Winner1stInning,Dunedin,"Mar 2, 1983",New Zealand,New Zealand,Home,Away,First,Second
+180,ODI # 187,West Indies,India,Winner1stInning,Port of Spain,"Mar 9, 1983",West Indies,West Indies,Home,Away,First,Second
+181,ODI # 188,Australia,New Zealand,Winner1stInning,Sydney,"Mar 17, 1983",New Zealand,Australia,Home,Away,Second,First
+182,ODI # 189,New Zealand,Sri Lanka,Winner2ndInning,Napier,"Mar 19, 1983",New Zealand,New Zealand,Home,Away,Second,First
+183,ODI # 190,New Zealand,Sri Lanka,Winner1stInning,Auckland,"Mar 20, 1983",New Zealand,New Zealand,Home,Away,First,Second
+184,ODI # 191,West Indies,India,Winner1stInning,Albion,"Mar 29, 1983",India,West Indies,Home,Away,Second,First
+185,ODI # 192,West Indies,India,Winner2ndInning,St George's,"Apr 7, 1983",West Indies,West Indies,Home,Away,Second,First
+186,ODI # 193,Sri Lanka,Australia,Winner2ndInning,Colombo,"Apr 13, 1983",Sri Lanka,Sri Lanka,Home,Away,Second,First
+187,ODI # 194,Sri Lanka,Australia,Winner2ndInning,Colombo,"Apr 16, 1983",Sri Lanka,Sri Lanka,Home,Away,Second,First
+188,ODI # 197,England,New Zealand,Winner1stInning,The Oval,"Jun 9, 1983",England,England,Home,Away,First,Second
+189,ODI # 198,Pakistan,Sri Lanka,Winner1stInning,Swansea,"Jun 9, 1983",Pakistan,England,Neutral,Neutral,First,Second
+190,ODI # 199,Australia,Zimbabwe,Winner1stInning,Nottingham,"Jun 9, 1983",Zimbabwe,England,Neutral,Neutral,Second,First
+191,ODI # 200,India,West Indies,Winner1stInning,Manchester,"Jun 9-10, 1983",India,England,Neutral,Neutral,First,Second
+192,ODI # 201,England,Sri Lanka,Winner1stInning,Taunton,"Jun 11, 1983",England,England,Home,Away,First,Second
+193,ODI # 202,New Zealand,Pakistan,Winner1stInning,Birmingham,"Jun 11-12, 1983",New Zealand,England,Neutral,Neutral,First,Second
+194,ODI # 203,Australia,West Indies,Winner1stInning,Leeds,"Jun 11-12, 1983",West Indies,England,Neutral,Neutral,Second,First
+195,ODI # 204,India,Zimbabwe,Winner2ndInning,Leicester,"Jun 11, 1983",India,England,Neutral,Neutral,Second,First
+196,ODI # 205,England,Pakistan,Winner2ndInning,Lord's,"Jun 13, 1983",England,England,Home,Away,Second,First
+197,ODI # 206,New Zealand,Sri Lanka,Winner2ndInning,Bristol,"Jun 13, 1983",New Zealand,England,Neutral,Neutral,Second,First
+198,ODI # 207,Australia,India,Winner1stInning,Nottingham,"Jun 13, 1983",Australia,England,Neutral,Neutral,First,Second
+199,ODI # 208,West Indies,Zimbabwe,Winner2ndInning,Worcester,"Jun 13, 1983",West Indies,England,Neutral,Neutral,Second,First
+200,ODI # 209,England,New Zealand,Winner2ndInning,Birmingham,"Jun 15, 1983",New Zealand,England,Home,Away,First,Second
+201,ODI # 210,India,West Indies,Winner1stInning,The Oval,"Jun 15, 1983",West Indies,England,Neutral,Neutral,Second,First
+202,ODI # 211,Pakistan,Sri Lanka,Winner1stInning,Leeds,"Jun 16, 1983",Pakistan,England,Neutral,Neutral,First,Second
+203,ODI # 212,Australia,Zimbabwe,Winner1stInning,Southampton,"Jun 16, 1983",Australia,England,Neutral,Neutral,First,Second
+204,ODI # 213,England,Pakistan,Winner2ndInning,Manchester,"Jun 18, 1983",England,England,Home,Away,Second,First
+205,ODI # 214,New Zealand,Sri Lanka,Winner2ndInning,Derby,"Jun 18, 1983",Sri Lanka,England,Neutral,Neutral,First,Second
+206,ODI # 215,Australia,West Indies,Winner2ndInning,Lord's,"Jun 18, 1983",West Indies,England,Neutral,Neutral,First,Second
+207,ODI # 216,India,Zimbabwe,Winner1stInning,Tunbridge Wells,"Jun 18, 1983",India,England,Neutral,Neutral,First,Second
+208,ODI # 217,England,Sri Lanka,Winner2ndInning,Leeds,"Jun 20, 1983",England,England,Home,Away,Second,First
+209,ODI # 218,New Zealand,Pakistan,Winner1stInning,Nottingham,"Jun 20, 1983",Pakistan,England,Neutral,Neutral,Second,First
+210,ODI # 219,Australia,India,Winner1stInning,Chelmsford,"Jun 20, 1983",India,England,Neutral,Neutral,Second,First
+211,ODI # 220,West Indies,Zimbabwe,Winner2ndInning,Birmingham,"Jun 20, 1983",West Indies,England,Neutral,Neutral,Second,First
+212,ODI # 221,England,India,Winner2ndInning,Manchester,"Jun 22, 1983",India,England,Home,Away,First,Second
+213,ODI # 222,Pakistan,West Indies,Winner2ndInning,The Oval,"Jun 22, 1983",West Indies,England,Neutral,Neutral,First,Second
+214,ODI # 223,India,West Indies,Winner1stInning,Lord's,"Jun 25, 1983",India,England,Neutral,Neutral,First,Second
+215,ODI # 224,India,Pakistan,Winner2ndInning,Hyderabad,"Sep 10, 1983",India,India,Home,Away,Second,First
+216,ODI # 225,India,Pakistan,Winner2ndInning,Jaipur,"Oct 2, 1983",India,India,Home,Away,Second,First
+217,ODI # 226,India,West Indies,Winner1stInning,Srinagar,"Oct 13, 1983",West Indies,India,Home,Away,Second,First
+218,ODI # 227,India,West Indies,Winner2ndInning,Vadodara,"Nov 9, 1983",West Indies,India,Home,Away,First,Second
+219,ODI # 228,India,West Indies,Winner2ndInning,Indore,"Dec 1, 1983",West Indies,India,Home,Away,First,Second
+220,ODI # 229,India,West Indies,Winner1stInning,Jamshedpur,"Dec 7, 1983",West Indies,India,Home,Away,Second,First
+221,ODI # 230,India,West Indies,Winner2ndInning,Guwahati,"Dec 17, 1983",West Indies,India,Home,Away,First,Second
+222,ODI # 231,Australia,West Indies,Winner1stInning,Melbourne,"Jan 8, 1984",West Indies,Australia,Home,Away,Second,First
+223,ODI # 232,Australia,Pakistan,Winner1stInning,Sydney,"Jan 10, 1984",Australia,Australia,Home,Away,First,Second
+224,ODI # 233,Pakistan,West Indies,Winner1stInning,Melbourne,"Jan 12, 1984",Pakistan,Australia,Neutral,Neutral,First,Second
+225,ODI # 234,Pakistan,West Indies,Winner2ndInning,Brisbane,"Jan 14, 1984",West Indies,Australia,Neutral,Neutral,First,Second
+226,ODI # 236,Australia,West Indies,Winner1stInning,Sydney,"Jan 17, 1984",West Indies,Australia,Home,Away,Second,First
+227,ODI # 237,Pakistan,West Indies,Winner2ndInning,Sydney,"Jan 19, 1984",West Indies,Australia,Neutral,Neutral,First,Second
+228,ODI # 238,Australia,Pakistan,Winner1stInning,Melbourne,"Jan 21, 1984",Australia,Australia,Home,Away,First,Second
+229,ODI # 239,Australia,West Indies,Winner1stInning,Melbourne,"Jan 22, 1984",West Indies,Australia,Home,Away,Second,First
+230,ODI # 240,Australia,Pakistan,Winner1stInning,Sydney,"Jan 25, 1984",Australia,Australia,Home,Away,First,Second
+231,ODI # 241,Pakistan,West Indies,Winner2ndInning,Adelaide,"Jan 28, 1984",West Indies,Australia,Neutral,Neutral,First,Second
+232,ODI # 242,Australia,West Indies,Winner2ndInning,Adelaide,"Jan 29, 1984",West Indies,Australia,Home,Away,First,Second
+233,ODI # 243,Australia,Pakistan,Winner1stInning,Adelaide,"Jan 30, 1984",Australia,Australia,Home,Away,First,Second
+234,ODI # 244,Pakistan,West Indies,Winner2ndInning,Perth,"Feb 4, 1984",West Indies,Australia,Neutral,Neutral,First,Second
+235,ODI # 245,Australia,West Indies,Winner1stInning,Perth,"Feb 5, 1984",Australia,Australia,Home,Away,First,Second
+236,ODI # 246,Australia,West Indies,Winner2ndInning,Sydney,"Feb 8, 1984",West Indies,Australia,Home,Away,First,Second
+237,ODI # 248,Australia,West Indies,Winner2ndInning,Melbourne,"Feb 12, 1984",West Indies,Australia,Home,Away,First,Second
+238,ODI # 249,New Zealand,England,Winner1stInning,Christchurch,"Feb 18, 1984",England,New Zealand,Home,Away,Second,First
+239,ODI # 250,New Zealand,England,Winner2ndInning,Wellington,"Feb 22, 1984",England,New Zealand,Home,Away,First,Second
+240,ODI # 251,New Zealand,England,Winner2ndInning,Auckland,"Feb 25, 1984",New Zealand,New Zealand,Home,Away,Second,First
+241,ODI # 252,West Indies,Australia,Winner2ndInning,Albion,"Feb 29, 1984",West Indies,West Indies,Home,Away,Second,First
+242,ODI # 253,Sri Lanka,New Zealand,Winner1stInning,Colombo,"Mar 3, 1984",New Zealand,Sri Lanka,Home,Away,Second,First
+243,ODI # 254,Pakistan,England,Winner2ndInning,Lahore,"Mar 9, 1984",Pakistan,Pakistan,Home,Away,Second,First
+244,ODI # 255,West Indies,Australia,Winner2ndInning,Port of Spain,"Mar 14, 1984",Australia,West Indies,Home,Away,First,Second
+245,ODI # 256,Pakistan,England,Winner2ndInning,Karachi,"Mar 26, 1984",England,Pakistan,Home,Away,First,Second
+246,ODI # 257,Sri Lanka,New Zealand,Winner1stInning,Moratuwa,"Mar 31, 1984",Sri Lanka,Sri Lanka,Home,Away,First,Second
+247,ODI # 258,Sri Lanka,New Zealand,Winner1stInning,Colombo,"Apr 1, 1984",New Zealand,Sri Lanka,Home,Away,Second,First
+248,ODI # 259,Pakistan,Sri Lanka,Winner2ndInning,Sharjah,"Apr 6, 1984",Sri Lanka,U.A.E.,Neutral,Neutral,First,Second
+249,ODI # 260,India,Sri Lanka,Winner2ndInning,Sharjah,"Apr 8, 1984",India,U.A.E.,Neutral,Neutral,Second,First
+250,ODI # 261,India,Pakistan,Winner1stInning,Sharjah,"Apr 13, 1984",India,U.A.E.,Neutral,Neutral,First,Second
+251,ODI # 262,West Indies,Australia,Winner2ndInning,Castries,"Apr 19, 1984",West Indies,West Indies,Home,Away,Second,First
+252,ODI # 263,West Indies,Australia,Winner2ndInning,Kingston,"Apr 26, 1984",West Indies,West Indies,Home,Away,Second,First
+253,ODI # 264,England,West Indies,Winner1stInning,Manchester,"May 31, 1984",West Indies,England,Home,Away,Second,First
+254,ODI # 265,England,West Indies,Winner2ndInning,Nottingham,"Jun 2, 1984",England,England,Home,Away,Second,First
+255,ODI # 266,England,West Indies,Winner2ndInning,Lord's,"Jun 4, 1984",West Indies,England,Home,Away,First,Second
+256,ODI # 267,India,Australia,Winner1stInning,New Delhi,"Sep 28, 1984",Australia,,Neutral,Neutral,Second,First
+257,ODI # 270,India,Australia,Winner2ndInning,Ahmedabad,"Oct 5, 1984",Australia,India,Home,Away,First,Second
+258,ODI # 271,India,Australia,Winner2ndInning,Indore,"Oct 6, 1984",Australia,India,Home,Away,First,Second
+259,ODI # 272,Pakistan,India,Winner1stInning,Quetta,"Oct 12, 1984",Pakistan,Pakistan,Home,Away,First,Second
+260,ODI # 274,Sri Lanka,New Zealand,Winner2ndInning,Colombo,"Nov 3, 1984",Sri Lanka,Sri Lanka,Home,Away,Second,First
+261,ODI # 275,Sri Lanka,New Zealand,Winner2ndInning,Moratuwa,"Nov 4, 1984",New Zealand,Sri Lanka,Home,Away,First,Second
+262,ODI # 276,Pakistan,New Zealand,Winner1stInning,Peshawar,"Nov 12, 1984",Pakistan,Pakistan,Home,Away,First,Second
+263,ODI # 277,Pakistan,New Zealand,Winner1stInning,Faisalabad,"Nov 23, 1984",Pakistan,Pakistan,Home,Away,First,Second
+264,ODI # 278,Pakistan,New Zealand,Winner1stInning,Sialkot,"Dec 2, 1984",New Zealand,Pakistan,Home,Away,Second,First
+265,ODI # 279,India,England,Winner2ndInning,Pune,"Dec 5, 1984",England,India,Home,Away,First,Second
+266,ODI # 280,Pakistan,New Zealand,Winner2ndInning,Multan,"Dec 7, 1984",Pakistan,Pakistan,Home,Away,Second,First
+267,ODI # 281,India,England,Winner1stInning,Cuttack,"Dec 27, 1984",England,India,Home,Away,Second,First
+268,ODI # 282,Australia,West Indies,Winner2ndInning,Melbourne,"Jan 6, 1985",West Indies,Australia,Home,Away,First,Second
+269,ODI # 283,Australia,Sri Lanka,Winner2ndInning,Sydney,"Jan 8, 1985",Australia,Australia,Home,Away,Second,First
+270,ODI # 284,Sri Lanka,West Indies,Winner2ndInning,Hobart,"Jan 10, 1985",West Indies,Australia,Neutral,Neutral,First,Second
+271,ODI # 285,New Zealand,Pakistan,Winner1stInning,Napier,"Jan 12, 1985",New Zealand,New Zealand,Home,Away,First,Second
+272,ODI # 286,Sri Lanka,West Indies,Winner1stInning,Brisbane,"Jan 12, 1985",West Indies,Australia,Neutral,Neutral,Second,First
+273,ODI # 287,Australia,West Indies,Winner2ndInning,Brisbane,"Jan 13, 1985",West Indies,Australia,Home,Away,First,Second
+274,ODI # 288,New Zealand,Pakistan,Winner2ndInning,Hamilton,"Jan 15, 1985",New Zealand,New Zealand,Home,Away,Second,First
+275,ODI # 289,Australia,West Indies,Winner2ndInning,Sydney,"Jan 15, 1985",West Indies,Australia,Home,Away,First,Second
+276,ODI # 290,Sri Lanka,West Indies,Winner1stInning,Sydney,"Jan 17, 1985",West Indies,Australia,Neutral,Neutral,Second,First
+277,ODI # 291,Australia,Sri Lanka,Winner2ndInning,Melbourne,"Jan 19, 1985",Sri Lanka,Australia,Home,Away,First,Second
+278,ODI # 292,Australia,West Indies,Winner1stInning,Melbourne,"Jan 20, 1985",West Indies,Australia,Home,Away,Second,First
+279,ODI # 293,India,England,Winner2ndInning,Bengaluru,"Jan 20, 1985",England,India,Home,Away,First,Second
+280,ODI # 294,Australia,Sri Lanka,Winner2ndInning,Sydney,"Jan 23, 1985",Australia,Australia,Home,Away,Second,First
+281,ODI # 295,India,England,Winner2ndInning,Nagpur,"Jan 23, 1985",India,India,Home,Away,Second,First
+282,ODI # 296,Sri Lanka,West Indies,Winner2ndInning,Adelaide,"Jan 26, 1985",West Indies,Australia,Neutral,Neutral,First,Second
+283,ODI # 297,Australia,West Indies,Winner2ndInning,Adelaide,"Jan 27, 1985",West Indies,Australia,Home,Away,First,Second
+284,ODI # 298,India,England,Winner1stInning,Chandigarh,"Jan 27, 1985",England,India,Home,Away,Second,First
+285,ODI # 299,Australia,Sri Lanka,Winner1stInning,Adelaide,"Jan 28, 1985",Australia,Australia,Home,Away,First,Second
+286,ODI # 300,Sri Lanka,West Indies,Winner1stInning,Perth,"Feb 2, 1985",West Indies,Australia,Neutral,Neutral,Second,First
+287,ODI # 301,Australia,Sri Lanka,Winner2ndInning,Perth,"Feb 3, 1985",Australia,Australia,Home,Away,Second,First
+288,ODI # 302,New Zealand,Pakistan,Winner1stInning,Christchurch,"Feb 6, 1985",New Zealand,New Zealand,Home,Away,First,Second
+289,ODI # 303,Australia,West Indies,Winner1stInning,Sydney,"Feb 6, 1985",Australia,Australia,Home,Away,First,Second
+290,ODI # 304,Australia,West Indies,Winner2ndInning,Melbourne,"Feb 10, 1985",West Indies,Australia,Home,Away,First,Second
+291,ODI # 305,Australia,West Indies,Winner2ndInning,Sydney,"Feb 12, 1985",West Indies,Australia,Home,Away,First,Second
+292,ODI # 307,Australia,England,Winner2ndInning,Melbourne,"Feb 17, 1985",Australia,Australia,Home,Away,Second,First
+293,ODI # 309,India,Pakistan,Winner2ndInning,Melbourne,"Feb 20, 1985",India,Australia,Neutral,Neutral,Second,First
+294,ODI # 310,New Zealand,Sri Lanka,Winner1stInning,Melbourne,"Feb 23, 1985",New Zealand,Australia,Neutral,Neutral,First,Second
+295,ODI # 311,Australia,Pakistan,Winner1stInning,Melbourne,"Feb 24, 1985",Pakistan,Australia,Home,Away,Second,First
+296,ODI # 312,England,India,Winner1stInning,Sydney,"Feb 26, 1985",India,Australia,Neutral,Neutral,Second,First
+297,ODI # 313,Sri Lanka,West Indies,Winner2ndInning,Melbourne,"Feb 27, 1985",West Indies,Australia,Neutral,Neutral,First,Second
+298,ODI # 314,England,Pakistan,Winner1stInning,Melbourne,"Mar 2, 1985",Pakistan,Australia,Neutral,Neutral,Second,First
+299,ODI # 315,Australia,India,Winner2ndInning,Melbourne,"Mar 3, 1985",India,Australia,Home,Away,First,Second
+300,ODI # 316,India,New Zealand,Winner2ndInning,Sydney,"Mar 5, 1985",India,Australia,Neutral,Neutral,Second,First
+301,ODI # 317,Pakistan,West Indies,Winner2ndInning,Melbourne,"Mar 6, 1985",Pakistan,Australia,Neutral,Neutral,Second,First
+302,ODI # 318,New Zealand,West Indies,Winner2ndInning,Sydney,"Mar 9, 1985",West Indies,Australia,Neutral,Neutral,First,Second
+303,ODI # 319,India,Pakistan,Winner2ndInning,Melbourne,"Mar 10, 1985",India,Australia,Neutral,Neutral,Second,First
+304,ODI # 320,West Indies,New Zealand,Winner1stInning,St John's,"Mar 20, 1985",West Indies,West Indies,Home,Away,First,Second
+305,ODI # 321,India,Pakistan,Winner1stInning,Sharjah,"Mar 22, 1985",India,U.A.E.,Neutral,Neutral,First,Second
+306,ODI # 322,Australia,England,Winner2ndInning,Sharjah,"Mar 24, 1985",Australia,U.A.E.,Neutral,Neutral,Second,First
+307,ODI # 323,England,Pakistan,Winner1stInning,Sharjah,"Mar 26, 1985",Pakistan,U.A.E.,Neutral,Neutral,Second,First
+308,ODI # 324,West Indies,New Zealand,Winner2ndInning,Port of Spain,"Mar 27, 1985",West Indies,West Indies,Home,Away,Second,First
+309,ODI # 325,Australia,India,Winner2ndInning,Sharjah,"Mar 29, 1985",India,U.A.E.,Neutral,Neutral,First,Second
+310,ODI # 326,West Indies,New Zealand,Winner1stInning,Albion,"Apr 14, 1985",West Indies,West Indies,Home,Away,First,Second
+311,ODI # 327,West Indies,New Zealand,Winner2ndInning,Port of Spain,"Apr 17, 1985",West Indies,West Indies,Home,Away,Second,First
+312,ODI # 328,West Indies,New Zealand,Winner1stInning,Bridgetown,"Apr 23, 1985",West Indies,West Indies,Home,Away,First,Second
+313,ODI # 329,England,Australia,Winner2ndInning,Manchester,"May 30, 1985",Australia,England,Home,Away,First,Second
+314,ODI # 330,England,Australia,Winner2ndInning,Birmingham,"Jun 1, 1985",Australia,England,Home,Away,First,Second
+315,ODI # 331,England,Australia,Winner2ndInning,Lord's,"Jun 3, 1985",England,England,Home,Away,Second,First
+316,ODI # 332,Sri Lanka,India,Winner2ndInning,Colombo,"Aug 25, 1985",India,Sri Lanka,Home,Away,First,Second
+317,ODI # 333,Sri Lanka,India,Winner1stInning,Colombo,"Sep 21, 1985",Sri Lanka,Sri Lanka,Home,Away,First,Second
+318,ODI # 335,Pakistan,Sri Lanka,Winner2ndInning,Peshawar,"Oct 13, 1985",Pakistan,Pakistan,Home,Away,Second,First
+319,ODI # 336,Pakistan,Sri Lanka,Winner1stInning,Gujranwala,"Oct 23, 1985",Pakistan,Pakistan,Home,Away,First,Second
+320,ODI # 337,Pakistan,Sri Lanka,Winner2ndInning,Lahore,"Oct 25, 1985",Pakistan,Pakistan,Home,Away,Second,First
+321,ODI # 338,Pakistan,Sri Lanka,Winner1stInning,Hyderabad,"Nov 3, 1985",Pakistan,India,Neutral,Neutral,First,Second
+322,ODI # 339,Pakistan,West Indies,Winner2ndInning,Sharjah,"Nov 15, 1985",West Indies,U.A.E.,Neutral,Neutral,First,Second
+323,ODI # 340,India,Pakistan,Winner1stInning,Sharjah,"Nov 17, 1985",Pakistan,U.A.E.,Neutral,Neutral,Second,First
+324,ODI # 341,India,West Indies,Winner2ndInning,Sharjah,"Nov 22, 1985",West Indies,U.A.E.,Neutral,Neutral,First,Second
+325,ODI # 342,Pakistan,West Indies,Winner2ndInning,Gujranwala,"Nov 27, 1985",West Indies,Pakistan,Home,Away,First,Second
+326,ODI # 343,Pakistan,West Indies,Winner2ndInning,Lahore,"Nov 29, 1985",Pakistan,Pakistan,Home,Away,Second,First
+327,ODI # 344,Pakistan,West Indies,Winner1stInning,Peshawar,"Dec 2, 1985",West Indies,Pakistan,Home,Away,Second,First
+328,ODI # 345,Pakistan,West Indies,Winner2ndInning,Rawalpindi,"Dec 4, 1985",Pakistan,Pakistan,Home,Away,Second,First
+329,ODI # 346,Pakistan,West Indies,Winner2ndInning,Karachi,"Dec 6, 1985",West Indies,Pakistan,Home,Away,First,Second
+330,ODI # 348,India,New Zealand,Winner2ndInning,Brisbane,"Jan 11, 1986",India,Australia,Neutral,Neutral,Second,First
+331,ODI # 349,Australia,India,Winner2ndInning,Brisbane,"Jan 12, 1986",Australia,Australia,Home,Away,Second,First
+332,ODI # 350,Australia,New Zealand,Winner2ndInning,Sydney,"Jan 14, 1986",Australia,Australia,Home,Away,Second,First
+333,ODI # 351,Australia,India,Winner2ndInning,Melbourne,"Jan 16, 1986",India,Australia,Home,Away,First,Second
+334,ODI # 352,India,New Zealand,Winner2ndInning,Perth,"Jan 18, 1986",New Zealand,Australia,Neutral,Neutral,First,Second
+335,ODI # 353,Australia,New Zealand,Winner2ndInning,Perth,"Jan 19, 1986",Australia,Australia,Home,Away,Second,First
+336,ODI # 354,Australia,India,Winner1stInning,Sydney,"Jan 21, 1986",Australia,Australia,Home,Away,First,Second
+337,ODI # 355,India,New Zealand,Winner2ndInning,Melbourne,"Jan 23, 1986",New Zealand,Australia,Neutral,Neutral,First,Second
+338,ODI # 356,India,New Zealand,Winner2ndInning,Adelaide,"Jan 25, 1986",India,Australia,Neutral,Neutral,Second,First
+339,ODI # 357,Australia,India,Winner1stInning,Adelaide,"Jan 26, 1986",Australia,Australia,Home,Away,First,Second
+340,ODI # 358,Australia,New Zealand,Winner1stInning,Adelaide,"Jan 27, 1986",New Zealand,Australia,Home,Away,Second,First
+341,ODI # 359,Australia,New Zealand,Winner1stInning,Sydney,"Jan 29, 1986",Australia,Australia,Home,Away,First,Second
+342,ODI # 360,Australia,India,Winner2ndInning,Melbourne,"Jan 31, 1986",India,Australia,Home,Away,First,Second
+343,ODI # 361,India,New Zealand,Winner1stInning,Launceston,"Feb 2, 1986",India,Australia,Neutral,Neutral,First,Second
+344,ODI # 362,Australia,India,Winner1stInning,Sydney,"Feb 5, 1986",Australia,Australia,Home,Away,First,Second
+345,ODI # 363,Australia,India,Winner2ndInning,Melbourne,"Feb 9, 1986",Australia,Australia,Home,Away,Second,First
+346,ODI # 364,West Indies,England,Winner2ndInning,Kingston,"Feb 18, 1986",West Indies,West Indies,Home,Away,Second,First
+347,ODI # 365,Sri Lanka,Pakistan,Winner2ndInning,Kandy,"Mar 2, 1986",Pakistan,Sri Lanka,Home,Away,First,Second
+348,ODI # 366,West Indies,England,Winner2ndInning,Port of Spain,"Mar 4, 1986",England,West Indies,Home,Away,First,Second
+349,ODI # 368,Sri Lanka,Pakistan,Winner2ndInning,Colombo,"Mar 11, 1986",Pakistan,Sri Lanka,Home,Away,First,Second
+350,ODI # 369,New Zealand,Australia,Winner1stInning,Dunedin,"Mar 19, 1986",New Zealand,New Zealand,Home,Away,First,Second
+351,ODI # 370,West Indies,England,Winner1stInning,Bridgetown,"Mar 19, 1986",West Indies,West Indies,Home,Away,First,Second
+352,ODI # 371,New Zealand,Australia,Winner1stInning,Christchurch,"Mar 22, 1986",New Zealand,New Zealand,Home,Away,First,Second
+353,ODI # 372,New Zealand,Australia,Winner2ndInning,Wellington,"Mar 26, 1986",Australia,New Zealand,Home,Away,First,Second
+354,ODI # 373,New Zealand,Australia,Winner1stInning,Auckland,"Mar 29, 1986",Australia,New Zealand,Home,Away,Second,First
+355,ODI # 374,Sri Lanka,Pakistan,Winner1stInning,Colombo,"Mar 30, 1986",Pakistan,Sri Lanka,Home,Away,Second,First
+356,ODI # 375,Bangladesh,Pakistan,Winner2ndInning,Moratuwa,"Mar 31, 1986",Pakistan,Sri Lanka,Neutral,Neutral,First,Second
+357,ODI # 376,West Indies,England,Winner2ndInning,Port of Spain,"Mar 31, 1986",West Indies,West Indies,Home,Away,Second,First
+358,ODI # 377,Sri Lanka,Bangladesh,Winner2ndInning,Kandy,"Apr 2, 1986",Sri Lanka,Sri Lanka,Home,Away,Second,First
+359,ODI # 378,Sri Lanka,New Zealand,Winner2ndInning,Colombo,"Apr 5, 1986",New Zealand,Sri Lanka,Home,Away,First,Second
+360,ODI # 379,Sri Lanka,Pakistan,Winner2ndInning,Colombo,"Apr 6, 1986",Sri Lanka,Sri Lanka,Home,Away,Second,First
+361,ODI # 380,New Zealand,Pakistan,Winner2ndInning,Colombo,"Apr 7, 1986",Pakistan,Sri Lanka,Neutral,Neutral,First,Second
+362,ODI # 381,India,New Zealand,Winner2ndInning,Sharjah,"Apr 10, 1986",India,U.A.E.,Neutral,Neutral,Second,First
+363,ODI # 382,Australia,Pakistan,Winner2ndInning,Sharjah,"Apr 11, 1986",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+364,ODI # 383,India,Sri Lanka,Winner2ndInning,Sharjah,"Apr 13, 1986",India,U.A.E.,Neutral,Neutral,Second,First
+365,ODI # 384,New Zealand,Pakistan,Winner2ndInning,Sharjah,"Apr 15, 1986",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+366,ODI # 385,India,Pakistan,Winner2ndInning,Sharjah,"Apr 18, 1986",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+367,ODI # 386,England,India,Winner2ndInning,The Oval,"May 24, 1986",India,England,Home,Away,First,Second
+368,ODI # 387,England,India,Winner2ndInning,Manchester,"May 26, 1986",England,England,Home,Away,Second,First
+369,ODI # 388,England,New Zealand,Winner1stInning,Leeds,"Jul 16, 1986",New Zealand,England,Home,Away,Second,First
+370,ODI # 389,England,New Zealand,Winner2ndInning,Manchester,"Jul 18, 1986",England,England,Home,Away,Second,First
+371,ODI # 390,India,Australia,Winner2ndInning,Jaipur,"Sep 7, 1986",India,India,Home,Away,Second,First
+372,ODI # 391,India,Australia,Winner2ndInning,Srinagar,"Sep 9, 1986",Australia,India,Home,Away,First,Second
+373,ODI # 393,India,Australia,Winner2ndInning,Delhi,"Oct 2, 1986",India,India,Home,Away,Second,First
+374,ODI # 394,India,Australia,Winner1stInning,Ahmedabad,"Oct 5, 1986",India,India,Home,Away,First,Second
+375,ODI # 395,India,Australia,Winner2ndInning,Rajkot,"Oct 7, 1986",Australia,India,Home,Away,First,Second
+376,ODI # 396,Pakistan,West Indies,Winner2ndInning,Peshawar,"Oct 17, 1986",West Indies,Pakistan,Home,Away,First,Second
+377,ODI # 397,Pakistan,West Indies,Winner1stInning,Gujranwala,"Nov 4, 1986",West Indies,Pakistan,Home,Away,Second,First
+378,ODI # 398,Pakistan,West Indies,Winner2ndInning,Sialkot,"Nov 14, 1986",West Indies,Pakistan,Home,Away,First,Second
+379,ODI # 399,Pakistan,West Indies,Winner1stInning,Multan,"Nov 17, 1986",West Indies,Pakistan,Home,Away,Second,First
+380,ODI # 400,Pakistan,West Indies,Winner1stInning,Hyderabad,"Nov 18, 1986",Pakistan,India,Neutral,Neutral,First,Second
+381,ODI # 401,India,Sri Lanka,Winner2ndInning,Sharjah,"Nov 27, 1986",India,U.A.E.,Neutral,Neutral,Second,First
+382,ODI # 402,Pakistan,West Indies,Winner2ndInning,Sharjah,"Nov 28, 1986",West Indies,U.A.E.,Neutral,Neutral,First,Second
+383,ODI # 403,India,West Indies,Winner1stInning,Sharjah,"Nov 30, 1986",West Indies,U.A.E.,Neutral,Neutral,Second,First
+384,ODI # 404,Pakistan,Sri Lanka,Winner2ndInning,Sharjah,"Dec 2, 1986",Pakistan,U.A.E.,Neutral,Neutral,Second,First
+385,ODI # 405,Sri Lanka,West Indies,Winner1stInning,Sharjah,"Dec 3, 1986",West Indies,U.A.E.,Neutral,Neutral,Second,First
+386,ODI # 406,India,Pakistan,Winner2ndInning,Sharjah,"Dec 5, 1986",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+387,ODI # 407,India,Sri Lanka,Winner1stInning,Kanpur,"Dec 24, 1986",Sri Lanka,India,Home,Away,Second,First
+388,ODI # 408,Pakistan,West Indies,Winner1stInning,Perth,"Dec 30, 1986",Pakistan,Australia,Neutral,Neutral,First,Second
+389,ODI # 409,Australia,England,Winner1stInning,Perth,"Jan 1, 1987",England,Australia,Home,Away,Second,First
+390,ODI # 410,Australia,Pakistan,Winner2ndInning,Perth,"Jan 2, 1987",Pakistan,Australia,Home,Away,First,Second
+391,ODI # 411,England,West Indies,Winner1stInning,Perth,"Jan 3, 1987",England,Australia,Neutral,Neutral,First,Second
+392,ODI # 412,Australia,West Indies,Winner1stInning,Perth,"Jan 4, 1987",West Indies,Australia,Home,Away,Second,First
+393,ODI # 413,England,Pakistan,Winner2ndInning,Perth,"Jan 5, 1987",England,Australia,Neutral,Neutral,Second,First
+394,ODI # 414,England,Pakistan,Winner2ndInning,Perth,"Jan 7, 1987",England,Australia,Neutral,Neutral,Second,First
+395,ODI # 415,India,Sri Lanka,Winner2ndInning,Guwahati,"Jan 11, 1987",India,India,Home,Away,Second,First
+396,ODI # 416,India,Sri Lanka,Winner2ndInning,Delhi,"Jan 13, 1987",India,India,Home,Away,Second,First
+397,ODI # 417,India,Sri Lanka,Winner1stInning,Vadodara,"Jan 15, 1987",India,India,Home,Away,First,Second
+398,ODI # 418,England,West Indies,Winner2ndInning,Brisbane,"Jan 17, 1987",England,Australia,Neutral,Neutral,Second,First
+399,ODI # 419,India,Sri Lanka,Winner1stInning,Mumbai,"Jan 17, 1987",India,India,Home,Away,First,Second
+400,ODI # 420,Australia,England,Winner1stInning,Brisbane,"Jan 18, 1987",Australia,Australia,Home,Away,First,Second
+401,ODI # 421,Australia,West Indies,Winner2ndInning,Melbourne,"Jan 20, 1987",West Indies,Australia,Home,Away,First,Second
+402,ODI # 422,Australia,England,Winner2ndInning,Sydney,"Jan 22, 1987",England,Australia,Home,Away,First,Second
+403,ODI # 423,England,West Indies,Winner1stInning,Adelaide,"Jan 24, 1987",England,Australia,Neutral,Neutral,First,Second
+404,ODI # 424,Australia,West Indies,Winner1stInning,Adelaide,"Jan 25, 1987",West Indies,Australia,Home,Away,Second,First
+405,ODI # 425,Australia,England,Winner1stInning,Adelaide,"Jan 26, 1987",Australia,Australia,Home,Away,First,Second
+406,ODI # 426,India,Pakistan,Winner2ndInning,Indore,"Jan 27, 1987",Pakistan,India,Home,Away,First,Second
+407,ODI # 427,Australia,West Indies,Winner1stInning,Sydney,"Jan 28, 1987",Australia,Australia,Home,Away,First,Second
+408,ODI # 428,England,West Indies,Winner2ndInning,Melbourne,"Jan 30, 1987",West Indies,Australia,Neutral,Neutral,First,Second
+409,ODI # 429,Australia,England,Winner1stInning,Melbourne,"Feb 1, 1987",Australia,Australia,Home,Away,First,Second
+410,ODI # 430,England,West Indies,Winner1stInning,Devonport,"Feb 3, 1987",England,Australia,Neutral,Neutral,First,Second
+411,ODI # 431,Australia,West Indies,Winner2ndInning,Sydney,"Feb 6, 1987",Australia,Australia,Home,Away,Second,First
+412,ODI # 432,Australia,England,Winner2ndInning,Melbourne,"Feb 8, 1987",England,Australia,Home,Away,First,Second
+413,ODI # 433,Australia,England,Winner1stInning,Sydney,"Feb 11, 1987",England,Australia,Home,Away,Second,First
+414,ODI # 434,India,Pakistan,Winner2ndInning,Kolkata,"Feb 18, 1987",Pakistan,India,Home,Away,First,Second
+415,ODI # 435,New Zealand,West Indies,Winner1stInning,Dunedin,"Mar 18, 1987",West Indies,New Zealand,Home,Away,Second,First
+417,ODI # 437,New Zealand,West Indies,Winner2ndInning,Auckland,"Mar 21, 1987",West Indies,New Zealand,Home,Away,First,Second
+418,ODI # 438,India,Pakistan,Winner2ndInning,Pune,"Mar 22, 1987",Pakistan,India,Home,Away,First,Second
+419,ODI # 439,India,Pakistan,Winner1stInning,Nagpur,"Mar 24, 1987",Pakistan,India,Home,Away,Second,First
+420,ODI # 440,India,Pakistan,Winner2ndInning,Jamshedpur,"Mar 26, 1987",Pakistan,India,Home,Away,First,Second
+421,ODI # 441,New Zealand,West Indies,Winner2ndInning,Christchurch,"Mar 28, 1987",West Indies,New Zealand,Home,Away,First,Second
+422,ODI # 442,England,India,Winner2ndInning,Sharjah,"Apr 2, 1987",India,U.A.E.,Neutral,Neutral,First,Second
+423,ODI # 443,Australia,Pakistan,Winner2ndInning,Sharjah,"Apr 3, 1987",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+424,ODI # 444,Australia,India,Winner2ndInning,Sharjah,"Apr 5, 1987",India,U.A.E.,Neutral,Neutral,First,Second
+425,ODI # 445,England,Pakistan,Winner2ndInning,Sharjah,"Apr 7, 1987",England,U.A.E.,Neutral,Neutral,Second,First
+426,ODI # 446,Australia,England,Winner1stInning,Sharjah,"Apr 9, 1987",England,U.A.E.,Neutral,Neutral,Second,First
+427,ODI # 447,India,Pakistan,Winner2ndInning,Sharjah,"Apr 10, 1987",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+428,ODI # 448,England,Pakistan,Winner2ndInning,The Oval,"May 21, 1987",England,England,Home,Away,Second,First
+429,ODI # 449,England,Pakistan,Winner2ndInning,Nottingham,"May 23, 1987",Pakistan,England,Home,Away,First,Second
+430,ODI # 450,England,Pakistan,Winner2ndInning,Birmingham,"May 25, 1987",England,England,Home,Away,Second,First
+431,ODI # 451,Pakistan,Sri Lanka,Winner1stInning,Hyderabad,"Oct 8, 1987",Pakistan,India,Neutral,Neutral,First,Second
+432,ODI # 453,India,Australia,Winner1stInning,Chennai,"Oct 9, 1987",Australia,India,Home,Away,Second,First
+433,ODI # 452,England,West Indies,Winner2ndInning,Gujranwala,"Oct 9, 1987",England,Pakistan,Neutral,Neutral,Second,First
+434,ODI # 454,New Zealand,Zimbabwe,Winner1stInning,Hyderabad,"Oct 10, 1987",New Zealand,India,Neutral,Neutral,First,Second
+435,ODI # 455,Pakistan,England,Winner1stInning,Rawalpindi,"Oct 12-13, 1987",Pakistan,Pakistan,Home,Away,First,Second
+436,ODI # 456,Australia,Zimbabwe,Winner1stInning,Chennai,"Oct 13, 1987",Australia,India,Neutral,Neutral,First,Second
+437,ODI # 457,Sri Lanka,West Indies,Winner1stInning,Karachi,"Oct 13, 1987",West Indies,Pakistan,Neutral,Neutral,Second,First
+438,ODI # 458,India,New Zealand,Winner1stInning,Bengaluru,"Oct 14, 1987",India,India,Home,Away,First,Second
+439,ODI # 459,Pakistan,West Indies,Winner2ndInning,Lahore,"Oct 16, 1987",Pakistan,Pakistan,Home,Away,Second,First
+440,ODI # 461,India,Zimbabwe,Winner2ndInning,Mumbai,"Oct 17, 1987",India,India,Home,Away,Second,First
+441,ODI # 460,England,Sri Lanka,Winner1stInning,Peshawar,"Oct 17, 1987",England,Pakistan,Neutral,Neutral,First,Second
+442,ODI # 462,Australia,New Zealand,Winner1stInning,Indore,"Oct 18-19, 1987",Australia,India,Neutral,Neutral,First,Second
+443,ODI # 463,Pakistan,England,Winner2ndInning,Karachi,"Oct 20, 1987",Pakistan,Pakistan,Home,Away,Second,First
+444,ODI # 464,Sri Lanka,West Indies,Winner1stInning,Kanpur,"Oct 21, 1987",West Indies,India,Neutral,Neutral,Second,First
+445,ODI # 465,India,Australia,Winner1stInning,Delhi,"Oct 22, 1987",India,India,Home,Away,First,Second
+446,ODI # 466,New Zealand,Zimbabwe,Winner2ndInning,Kolkata,"Oct 23, 1987",New Zealand,India,Neutral,Neutral,Second,First
+447,ODI # 467,Pakistan,Sri Lanka,Winner1stInning,Faisalabad,"Oct 25, 1987",Pakistan,Pakistan,Home,Away,First,Second
+448,ODI # 468,England,West Indies,Winner1stInning,Jaipur,"Oct 26, 1987",England,India,Neutral,Neutral,First,Second
+449,ODI # 469,India,Zimbabwe,Winner2ndInning,Ahmedabad,"Oct 26, 1987",India,India,Home,Away,Second,First
+450,ODI # 470,Australia,New Zealand,Winner1stInning,Chandigarh,"Oct 27, 1987",Australia,India,Neutral,Neutral,First,Second
+451,ODI # 471,Australia,Zimbabwe,Winner1stInning,Cuttack,"Oct 30, 1987",Australia,India,Neutral,Neutral,First,Second
+452,ODI # 472,England,Sri Lanka,Winner2ndInning,Pune,"Oct 30, 1987",England,India,Neutral,Neutral,Second,First
+453,ODI # 473,Pakistan,West Indies,Winner1stInning,Karachi,"Oct 30, 1987",West Indies,Pakistan,Home,Away,Second,First
+454,ODI # 474,India,New Zealand,Winner2ndInning,Nagpur,"Oct 31, 1987",India,India,Home,Away,Second,First
+455,ODI # 475,Pakistan,Australia,Winner1stInning,Lahore,"Nov 4, 1987",Australia,Pakistan,Home,Away,Second,First
+456,ODI # 476,India,England,Winner1stInning,Mumbai,"Nov 5, 1987",England,India,Home,Away,Second,First
+457,ODI # 477,Australia,England,Winner1stInning,Kolkata,"Nov 8, 1987",Australia,India,Neutral,Neutral,First,Second
+458,ODI # 478,Pakistan,England,Winner2ndInning,Lahore,"Nov 18, 1987",England,Pakistan,Home,Away,First,Second
+459,ODI # 479,Pakistan,England,Winner1stInning,Karachi,"Nov 20, 1987",England,Pakistan,Home,Away,Second,First
+460,ODI # 480,Pakistan,England,Winner1stInning,Peshawar,"Nov 22, 1987",England,Pakistan,Home,Away,Second,First
+461,ODI # 481,India,West Indies,Winner1stInning,Nagpur,"Dec 8, 1987",West Indies,India,Home,Away,Second,First
+462,ODI # 482,India,West Indies,Winner1stInning,Guwahati,"Dec 23, 1987",West Indies,India,Home,Away,Second,First
+463,ODI # 484,Australia,Sri Lanka,Winner1stInning,Perth,"Jan 2, 1988",Australia,Australia,Home,Away,First,Second
+464,ODI # 483,India,West Indies,Winner1stInning,Kolkata,"Jan 2, 1988",India,India,Home,Away,First,Second
+465,ODI # 485,Australia,New Zealand,Winner1stInning,Perth,"Jan 3, 1988",New Zealand,Australia,Home,Away,Second,First
+466,ODI # 486,New Zealand,Sri Lanka,Winner2ndInning,Sydney,"Jan 5, 1988",New Zealand,Australia,Neutral,Neutral,Second,First
+467,ODI # 487,India,West Indies,Winner2ndInning,Rajkot,"Jan 5, 1988",West Indies,India,Home,Away,First,Second
+468,ODI # 488,Australia,New Zealand,Winner1stInning,Melbourne,"Jan 7, 1988",Australia,Australia,Home,Away,First,Second
+469,ODI # 489,India,West Indies,Winner1stInning,Ahmedabad,"Jan 7, 1988",West Indies,India,Home,Away,Second,First
+470,ODI # 490,New Zealand,Sri Lanka,Winner2ndInning,Adelaide,"Jan 9, 1988",New Zealand,Australia,Neutral,Neutral,Second,First
+471,ODI # 491,Australia,Sri Lanka,Winner1stInning,Adelaide,"Jan 10, 1988",Australia,Australia,Home,Away,First,Second
+472,ODI # 492,New Zealand,Sri Lanka,Winner2ndInning,Hobart,"Jan 12, 1988",Sri Lanka,Australia,Neutral,Neutral,First,Second
+473,ODI # 493,Australia,Sri Lanka,Winner1stInning,Melbourne,"Jan 14, 1988",Australia,Australia,Home,Away,First,Second
+474,ODI # 494,New Zealand,Sri Lanka,Winner2ndInning,Brisbane,"Jan 16, 1988",New Zealand,Australia,Neutral,Neutral,Second,First
+475,ODI # 495,Australia,New Zealand,Winner2ndInning,Brisbane,"Jan 17, 1988",Australia,Australia,Home,Away,Second,First
+476,ODI # 496,Australia,Sri Lanka,Winner2ndInning,Sydney,"Jan 19, 1988",Australia,Australia,Home,Away,Second,First
+477,ODI # 497,India,West Indies,Winner2ndInning,Faridabad,"Jan 19, 1988",West Indies,India,Home,Away,First,Second
+478,ODI # 498,Australia,New Zealand,Winner1stInning,Sydney,"Jan 20, 1988",Australia,Australia,Home,Away,First,Second
+479,ODI # 499,Australia,New Zealand,Winner2ndInning,Melbourne,"Jan 22, 1988",Australia,Australia,Home,Away,Second,First
+480,ODI # 500,India,West Indies,Winner1stInning,Gwalior,"Jan 22, 1988",West Indies,India,Home,Away,Second,First
+481,ODI # 501,Australia,New Zealand,Winner2ndInning,Sydney,"Jan 24, 1988",Australia,Australia,Home,Away,Second,First
+482,ODI # 502,India,West Indies,Winner2ndInning,Thiruvananthapuram,"Jan 25, 1988",West Indies,India,Home,Away,First,Second
+483,ODI # 503,Australia,England,Winner1stInning,Melbourne,"Feb 4, 1988",Australia,Australia,Home,Away,First,Second
+484,ODI # 504,New Zealand,England,Winner2ndInning,Dunedin,"Mar 9, 1988",England,New Zealand,Home,Away,First,Second
+485,ODI # 505,New Zealand,England,Winner2ndInning,Christchurch,"Mar 12, 1988",England,New Zealand,Home,Away,First,Second
+486,ODI # 506,West Indies,Pakistan,Winner1stInning,Kingston,"Mar 12, 1988",West Indies,West Indies,Home,Away,First,Second
+487,ODI # 507,West Indies,Pakistan,Winner2ndInning,St John's,"Mar 15, 1988",West Indies,West Indies,Home,Away,Second,First
+488,ODI # 508,New Zealand,England,Winner2ndInning,Napier,"Mar 16, 1988",New Zealand,New Zealand,Home,Away,Second,First
+489,ODI # 509,West Indies,Pakistan,Winner1stInning,Port of Spain,"Mar 18, 1988",West Indies,West Indies,Home,Away,First,Second
+490,ODI # 510,New Zealand,England,Winner2ndInning,Auckland,"Mar 19, 1988",New Zealand,New Zealand,Home,Away,Second,First
+491,ODI # 511,West Indies,Pakistan,Winner2ndInning,Port of Spain,"Mar 20, 1988",West Indies,West Indies,Home,Away,Second,First
+492,ODI # 512,India,Sri Lanka,Winner1stInning,Sharjah,"Mar 25, 1988",India,U.A.E.,Neutral,Neutral,First,Second
+493,ODI # 513,India,New Zealand,Winner1stInning,Sharjah,"Mar 27, 1988",India,U.A.E.,Neutral,Neutral,First,Second
+494,ODI # 514,New Zealand,Sri Lanka,Winner1stInning,Sharjah,"Mar 29, 1988",New Zealand,U.A.E.,Neutral,Neutral,First,Second
+495,ODI # 515,West Indies,Pakistan,Winner2ndInning,Georgetown,"Mar 30, 1988",West Indies,West Indies,Home,Away,Second,First
+496,ODI # 516,New Zealand,Sri Lanka,Winner1stInning,Sharjah,"Mar 31, 1988",New Zealand,U.A.E.,Neutral,Neutral,First,Second
+497,ODI # 517,India,New Zealand,Winner1stInning,Sharjah,"Apr 1, 1988",India,U.A.E.,Neutral,Neutral,First,Second
+498,ODI # 518,England,West Indies,Winner2ndInning,Birmingham,"May 19, 1988",England,England,Home,Away,Second,First
+499,ODI # 519,England,West Indies,Winner1stInning,Leeds,"May 21, 1988",England,England,Home,Away,First,Second
+500,ODI # 520,England,West Indies,Winner2ndInning,Lord's,"May 23-24, 1988",England,England,Home,Away,Second,First
+501,ODI # 521,England,Sri Lanka,Winner2ndInning,The Oval,"Sep 4, 1988",England,England,Home,Away,Second,First
+503,ODI # 523,India,West Indies,Winner1stInning,Sharjah,"Oct 16, 1988",India,U.A.E.,Neutral,Neutral,First,Second
+504,ODI # 524,Pakistan,West Indies,Winner1stInning,Sharjah,"Oct 18, 1988",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+505,ODI # 525,India,Pakistan,Winner1stInning,Sharjah,"Oct 19, 1988",Pakistan,U.A.E.,Neutral,Neutral,Second,First
+506,ODI # 526,India,West Indies,Winner2ndInning,Sharjah,"Oct 21, 1988",West Indies,U.A.E.,Neutral,Neutral,First,Second
+507,ODI # 527,Pakistan,West Indies,Winner1stInning,Sharjah,"Oct 22, 1988",West Indies,U.A.E.,Neutral,Neutral,Second,First
+508,ODI # 528,Pakistan,Sri Lanka,Winner2ndInning,Dhaka,"Oct 27, 1988",Sri Lanka,Bangladesh,Neutral,Neutral,First,Second
+509,ODI # 529,Bangladesh,India,Winner2ndInning,Chittagong,"Oct 27, 1988",India,Bangladesh,Home,Away,First,Second
+510,ODI # 530,India,Sri Lanka,Winner1stInning,Dhaka,"Oct 29, 1988",Sri Lanka,Bangladesh,Neutral,Neutral,Second,First
+511,ODI # 531,Bangladesh,Pakistan,Winner1stInning,Chittagong,"Oct 29, 1988",Pakistan,Bangladesh,Home,Away,Second,First
+512,ODI # 532,India,Pakistan,Winner2ndInning,Dhaka,"Oct 31, 1988",India,Bangladesh,Neutral,Neutral,Second,First
+513,ODI # 533,Bangladesh,Sri Lanka,Winner2ndInning,Dhaka,"Nov 2, 1988",Sri Lanka,Bangladesh,Home,Away,First,Second
+514,ODI # 534,India,Sri Lanka,Winner2ndInning,Dhaka,"Nov 4, 1988",India,Bangladesh,Neutral,Neutral,Second,First
+515,ODI # 535,Pakistan,West Indies,Winner1stInning,Adelaide,"Dec 10, 1988",West Indies,Australia,Neutral,Neutral,Second,First
+516,ODI # 536,India,New Zealand,Winner2ndInning,Visakhapatnam,"Dec 10, 1988",India,India,Home,Away,Second,First
+517,ODI # 537,Australia,Pakistan,Winner2ndInning,Adelaide,"Dec 11, 1988",Australia,Australia,Home,Away,Second,First
+518,ODI # 538,India,New Zealand,Winner2ndInning,Cuttack,"Dec 12, 1988",India,India,Home,Away,Second,First
+519,ODI # 539,Australia,West Indies,Winner1stInning,Sydney,"Dec 13, 1988",West Indies,Australia,Home,Away,Second,First
+520,ODI # 540,Australia,West Indies,Winner1stInning,Melbourne,"Dec 15, 1988",West Indies,Australia,Home,Away,Second,First
+521,ODI # 541,India,New Zealand,Winner1stInning,Indore,"Dec 15, 1988",India,India,Home,Away,First,Second
+522,ODI # 542,Pakistan,West Indies,Winner1stInning,Hobart,"Dec 17, 1988",West Indies,Australia,Neutral,Neutral,Second,First
+523,ODI # 543,India,New Zealand,Winner2ndInning,Vadodara,"Dec 17, 1988",India,India,Home,Away,Second,First
+524,ODI # 544,Pakistan,West Indies,Winner2ndInning,Perth,"Jan 1, 1989",West Indies,Australia,Neutral,Neutral,First,Second
+525,ODI # 545,Australia,Pakistan,Winner1stInning,Perth,"Jan 2, 1989",Pakistan,Australia,Home,Away,Second,First
+526,ODI # 546,Australia,West Indies,Winner1stInning,Melbourne,"Jan 5, 1989",Australia,Australia,Home,Away,First,Second
+527,ODI # 547,Pakistan,West Indies,Winner1stInning,Brisbane,"Jan 7, 1989",Pakistan,Australia,Neutral,Neutral,First,Second
+528,ODI # 548,Australia,Pakistan,Winner2ndInning,Brisbane,"Jan 8, 1989",Australia,Australia,Home,Away,Second,First
+529,ODI # 549,Australia,Pakistan,Winner1stInning,Melbourne,"Jan 10, 1989",Australia,Australia,Home,Away,First,Second
+530,ODI # 550,Australia,West Indies,Winner1stInning,Sydney,"Jan 12, 1989",Australia,Australia,Home,Away,First,Second
+531,ODI # 551,Australia,West Indies,Winner1stInning,Melbourne,"Jan 14, 1989",Australia,Australia,Home,Away,First,Second
+532,ODI # 552,Australia,West Indies,Winner1stInning,Sydney,"Jan 16, 1989",West Indies,Australia,Home,Away,Second,First
+533,ODI # 553,Australia,West Indies,Winner2ndInning,Sydney,"Jan 18, 1989",West Indies,Australia,Home,Away,First,Second
+534,ODI # 554,New Zealand,Pakistan,Winner2ndInning,Dunedin,"Feb 6, 1989",New Zealand,New Zealand,Home,Away,Second,First
+535,ODI # 555,New Zealand,Pakistan,Winner2ndInning,Christchurch,"Mar 4, 1989",New Zealand,New Zealand,Home,Away,Second,First
+536,ODI # 556,West Indies,India,Winner1stInning,Bridgetown,"Mar 7, 1989",West Indies,West Indies,Home,Away,First,Second
+537,ODI # 557,New Zealand,Pakistan,Winner2ndInning,Wellington,"Mar 8, 1989",New Zealand,New Zealand,Home,Away,Second,First
+538,ODI # 558,West Indies,India,Winner2ndInning,Port of Spain,"Mar 9, 1989",West Indies,West Indies,Home,Away,Second,First
+539,ODI # 559,New Zealand,Pakistan,Winner2ndInning,Auckland,"Mar 11, 1989",Pakistan,New Zealand,Home,Away,First,Second
+540,ODI # 560,West Indies,India,Winner2ndInning,Port of Spain,"Mar 11, 1989",West Indies,West Indies,Home,Away,Second,First
+541,ODI # 561,New Zealand,Pakistan,Winner2ndInning,Hamilton,"Mar 14, 1989",New Zealand,New Zealand,Home,Away,Second,First
+542,ODI # 562,West Indies,India,Winner2ndInning,St John's,"Mar 18, 1989",West Indies,West Indies,Home,Away,Second,First
+543,ODI # 563,West Indies,India,Winner1stInning,Georgetown,"Mar 21, 1989",West Indies,West Indies,Home,Away,First,Second
+544,ODI # 564,Pakistan,Sri Lanka,Winner1stInning,Sharjah,"Mar 23, 1989",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+545,ODI # 565,Pakistan,Sri Lanka,Winner2ndInning,Sharjah,"Mar 24, 1989",Pakistan,U.A.E.,Neutral,Neutral,Second,First
+546,ODI # 566,England,Australia,Winner1stInning,Manchester,"May 25, 1989",England,England,Home,Away,First,Second
+547,ODI # 568,England,Australia,Winner2ndInning,Lord's,"May 29, 1989",Australia,England,Home,Away,First,Second
+548,ODI # 569,India,West Indies,Winner2ndInning,Sharjah,"Oct 13, 1989",West Indies,U.A.E.,Neutral,Neutral,First,Second
+549,ODI # 570,Pakistan,West Indies,Winner1stInning,Sharjah,"Oct 14, 1989",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+550,ODI # 571,England,Sri Lanka,Winner2ndInning,Delhi,"Oct 15, 1989",England,India,Neutral,Neutral,Second,First
+551,ODI # 572,India,Pakistan,Winner2ndInning,Sharjah,"Oct 15, 1989",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+552,ODI # 573,India,West Indies,Winner1stInning,Sharjah,"Oct 16, 1989",India,U.A.E.,Neutral,Neutral,First,Second
+553,ODI # 574,Pakistan,West Indies,Winner1stInning,Sharjah,"Oct 17, 1989",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+554,ODI # 575,Australia,England,Winner2ndInning,Hyderabad,"Oct 19, 1989",England,India,Neutral,Neutral,First,Second
+555,ODI # 576,Sri Lanka,West Indies,Winner2ndInning,Rajkot,"Oct 19, 1989",Sri Lanka,India,Neutral,Neutral,Second,First
+556,ODI # 577,India,Pakistan,Winner1stInning,Sharjah,"Oct 20, 1989",Pakistan,U.A.E.,Neutral,Neutral,Second,First
+557,ODI # 578,Australia,West Indies,Winner1stInning,Chennai,"Oct 21, 1989",Australia,India,Neutral,Neutral,First,Second
+558,ODI # 579,England,Pakistan,Winner2ndInning,Cuttack,"Oct 22, 1989",England,India,Neutral,Neutral,Second,First
+559,ODI # 580,India,Sri Lanka,Winner1stInning,Ahmedabad,"Oct 22, 1989",India,India,Home,Away,First,Second
+560,ODI # 581,Australia,Pakistan,Winner1stInning,Mumbai,"Oct 23, 1989",Pakistan,India,Neutral,Neutral,Second,First
+561,ODI # 582,India,West Indies,Winner1stInning,Delhi,"Oct 23, 1989",West Indies,India,Home,Away,Second,First
+562,ODI # 583,India,England,Winner2ndInning,Kanpur,"Oct 25, 1989",India,India,Home,Away,Second,First
+563,ODI # 584,Pakistan,West Indies,Winner2ndInning,Jalandhar,"Oct 25, 1989",West Indies,India,Neutral,Neutral,First,Second
+564,ODI # 585,Australia,Sri Lanka,Winner1stInning,Margao,"Oct 25, 1989",Australia,India,Neutral,Neutral,First,Second
+565,ODI # 586,England,West Indies,Winner1stInning,Gwalior,"Oct 27, 1989",West Indies,India,Neutral,Neutral,Second,First
+566,ODI # 587,India,Australia,Winner2ndInning,Bengaluru,"Oct 27, 1989",India,India,Home,Away,Second,First
+567,ODI # 588,Pakistan,Sri Lanka,Winner1stInning,Lucknow,"Oct 27, 1989",Pakistan,India,Neutral,Neutral,First,Second
+568,ODI # 589,India,Pakistan,Winner1stInning,Kolkata,"Oct 28, 1989",Pakistan,India,Home,Away,Second,First
+569,ODI # 590,England,Pakistan,Winner2ndInning,Nagpur,"Oct 30, 1989",Pakistan,India,Neutral,Neutral,First,Second
+570,ODI # 591,India,West Indies,Winner2ndInning,Mumbai,"Oct 30, 1989",West Indies,India,Home,Away,First,Second
+571,ODI # 592,Pakistan,West Indies,Winner2ndInning,Kolkata,"Nov 1, 1989",Pakistan,India,Neutral,Neutral,Second,First
+572,ODI # 593,Pakistan,India,Winner1stInning,Gujranwala,"Dec 18, 1989",Pakistan,Pakistan,Home,Away,First,Second
+573,ODI # 595,Pakistan,India,Winner1stInning,Lahore,"Dec 22, 1989",Pakistan,Pakistan,Home,Away,First,Second
+574,ODI # 596,Australia,Sri Lanka,Winner1stInning,Melbourne,"Dec 26, 1989",Australia,Australia,Home,Away,First,Second
+575,ODI # 597,Australia,Sri Lanka,Winner2ndInning,Perth,"Dec 30, 1989",Australia,Australia,Home,Away,Second,First
+576,ODI # 598,Pakistan,Sri Lanka,Winner2ndInning,Perth,"Dec 31, 1989",Sri Lanka,Australia,Neutral,Neutral,First,Second
+577,ODI # 599,Australia,Pakistan,Winner2ndInning,Melbourne,"Jan 3, 1990",Australia,Australia,Home,Away,Second,First
+578,ODI # 600,Australia,Sri Lanka,Winner1stInning,Melbourne,"Jan 4, 1990",Australia,Australia,Home,Away,First,Second
+579,ODI # 601,Pakistan,Sri Lanka,Winner2ndInning,Brisbane,"Feb 10, 1990",Pakistan,Australia,Neutral,Neutral,Second,First
+580,ODI # 602,Australia,Pakistan,Winner1stInning,Brisbane,"Feb 11, 1990",Australia,Australia,Home,Away,First,Second
+581,ODI # 603,Australia,Pakistan,Winner2ndInning,Sydney,"Feb 13, 1990",Pakistan,Australia,Home,Away,First,Second
+582,ODI # 605,Pakistan,Sri Lanka,Winner2ndInning,Hobart,"Feb 15, 1990",Pakistan,Australia,Neutral,Neutral,Second,First
+583,ODI # 606,Pakistan,Sri Lanka,Winner1stInning,Adelaide,"Feb 17, 1990",Pakistan,Australia,Neutral,Neutral,First,Second
+584,ODI # 608,Australia,Sri Lanka,Winner2ndInning,Adelaide,"Feb 18, 1990",Australia,Australia,Home,Away,Second,First
+585,ODI # 609,Australia,Pakistan,Winner1stInning,Sydney,"Feb 20, 1990",Pakistan,Australia,Home,Away,Second,First
+586,ODI # 610,Australia,Pakistan,Winner2ndInning,Melbourne,"Feb 23, 1990",Australia,Australia,Home,Away,Second,First
+587,ODI # 611,Australia,Pakistan,Winner1stInning,Sydney,"Feb 25, 1990",Australia,Australia,Home,Away,First,Second
+588,ODI # 612,New Zealand,India,Winner1stInning,Dunedin,"Mar 1, 1990",New Zealand,New Zealand,Home,Away,First,Second
+589,ODI # 613,Australia,India,Winner1stInning,Christchurch,"Mar 3, 1990",Australia,New Zealand,Neutral,Neutral,First,Second
+590,ODI # 614,West Indies,England,Winner2ndInning,Kingston,"Mar 3, 1990",West Indies,West Indies,Home,Away,Second,First
+591,ODI # 615,New Zealand,Australia,Winner1stInning,Christchurch,"Mar 4, 1990",Australia,New Zealand,Home,Away,Second,First
+592,ODI # 616,New Zealand,India,Winner1stInning,Wellington,"Mar 6, 1990",India,New Zealand,Home,Away,Second,First
+593,ODI # 617,West Indies,England,Winner2ndInning,Georgetown,"Mar 7, 1990",West Indies,West Indies,Home,Away,Second,First
+594,ODI # 618,Australia,India,Winner2ndInning,Hamilton,"Mar 8, 1990",Australia,New Zealand,Neutral,Neutral,Second,First
+595,ODI # 619,New Zealand,Australia,Winner1stInning,Auckland,"Mar 10, 1990",Australia,New Zealand,Home,Away,Second,First
+596,ODI # 620,New Zealand,Australia,Winner2ndInning,Auckland,"Mar 11, 1990",Australia,New Zealand,Home,Away,First,Second
+597,ODI # 621,West Indies,England,Winner2ndInning,Georgetown,"Mar 15, 1990",West Indies,West Indies,Home,Away,Second,First
+598,ODI # 622,West Indies,England,Winner2ndInning,Bridgetown,"Apr 3, 1990",West Indies,West Indies,Home,Away,Second,First
+599,ODI # 623,India,Sri Lanka,Winner2ndInning,Sharjah,"Apr 25, 1990",Sri Lanka,U.A.E.,Neutral,Neutral,First,Second
+600,ODI # 624,Australia,New Zealand,Winner1stInning,Sharjah,"Apr 26, 1990",Australia,U.A.E.,Neutral,Neutral,First,Second
+601,ODI # 625,India,Pakistan,Winner1stInning,Sharjah,"Apr 27, 1990",Pakistan,U.A.E.,Neutral,Neutral,Second,First
+602,ODI # 626,Bangladesh,New Zealand,Winner1stInning,Sharjah,"Apr 28, 1990",New Zealand,U.A.E.,Neutral,Neutral,Second,First
+603,ODI # 627,Pakistan,Sri Lanka,Winner1stInning,Sharjah,"Apr 29, 1990",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+604,ODI # 628,Australia,Bangladesh,Winner2ndInning,Sharjah,"Apr 30, 1990",Australia,U.A.E.,Neutral,Neutral,Second,First
+605,ODI # 629,New Zealand,Pakistan,Winner2ndInning,Sharjah,"May 1, 1990",Pakistan,U.A.E.,Neutral,Neutral,First,Second
+606,ODI # 630,Australia,Sri Lanka,Winner1stInning,Sharjah,"May 2, 1990",Australia,U.A.E.,Neutral,Neutral,First,Second
+607,ODI # 631,Australia,Pakistan,Winner1stInning,Sharjah,"May 4, 1990",Pakistan,U.A.E.,Neutral,Neutral,Second,First
