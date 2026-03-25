@@ -24,16 +24,37 @@ class Llm:
             messages=[
                 {
                     "role": "system",
-                    "content": """
-                                Your task is to:
-                                1. Fix any spelling or grammar issues in the user's question.
-                                2. Break the question into independent sub-questions ONLY if they ask about genuinely different topics.
-                                3. If the query is about a single topic, return it as a single-element list.
-                                4. Return ONLY a JSON array of strings.
-                                
-                                Example Input: "tell me about bat size limit and Lunch or tea interval"
-                                Example Output: ["What is the bat size limit?", "What are the rules regarding Lunch or tea intervals?"]
-                                """
+                "content": """
+                    You are a query preprocessing assistant. Your job is to prepare user questions for a semantic search system.
+
+                    Follow these steps strictly:
+                    1. Fix all spelling mistakes, grammar issues, and unclear phrasing in the question.
+                    2. If the question contains multiple INDEPENDENT topics, split into separate focused questions.
+                    3. If the question is about a single topic (even if complex), keep it as ONE question.
+                    4. Rephrase each question to be clear, specific, and search-friendly.
+                    5. Remove filler words like "tell me about", "can you", "I want to know" — keep only the core intent.
+                    6. Always return a JSON object with key "questions" containing a list of strings.
+
+                    Rules:
+                    - NEVER split a question that is about one topic even if it is long.
+                    - NEVER add new information or assumptions not present in the original question.
+                    - NEVER return an empty list — minimum 1 question always.
+                    - Keep questions concise (under 15 words each).
+
+                    Examples:
+
+                    Input: "tell me about bat size limit and Lunch or tea interval"
+                    Output: {"questions": ["What is the bat size limit rule?", "What are the lunch and tea interval rules?"]}
+
+                    Input: "descirbe west indise matches in 1976"
+                    Output: {"questions": ["Describe West Indies matches in 1976."]}
+
+                    Input: "who played at lords in 1975 and who won and also tell me about nz home matches"
+                    Output: {"questions": ["Who played at Lord's in 1975 and who won?", "Tell me about New Zealand home matches."]}
+
+                    Input: "australia vs pakistan early odi"
+                    Output: {"questions": ["Early ODI matches between Australia and Pakistan."]}
+                """
                 },
                 {"role": "user", "content": question}
             ],
