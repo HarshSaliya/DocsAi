@@ -31,7 +31,7 @@ if __name__ == "__main__":
         # Proceed to QA
         pipeline = RagPipeline(vector_store=vector_store)
 
-        question = "Describe Virat Kohli’s performance in 2016 IPL"
+        question = "match where Pakistan defeated India in Mohali"
 
         print(f"\nQUESTION: {question}\n")
 

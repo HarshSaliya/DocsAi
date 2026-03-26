@@ -130,7 +130,7 @@ with left_col:
                     df = pd.read_csv(st.session_state.uploaded_file_path)
                 else:
                     df = pd.read_excel(st.session_state.uploaded_file_path)
-                st.dataframe(df, use_container_width=True, height=700)
+                st.dataframe(df, width=True, height=700)
             except Exception as e:
                 st.error(f"Could not load an interactive preview for spreadsheet: {e}")
     else:

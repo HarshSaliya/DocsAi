@@ -42,7 +42,6 @@ class RagPipeline:
                 ],
                 query=FusionQuery(fusion=Fusion.RRF),
                 limit=15,
-                # score_threshold=0.70,
                 with_payload=True,
             ).points
 
