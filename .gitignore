@@ -65,3 +65,5 @@ qdrant_storage/
 *.tmp
 *.bak
 .data/pdfs
+
+./media

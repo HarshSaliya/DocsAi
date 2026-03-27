@@ -1,4 +1,5 @@
 import os
+import json
 from dotenv import load_dotenv
 from groq import Groq
 from openai import OpenAI
@@ -60,7 +61,6 @@ class Llm:
             ],
             response_format={"type": "json_object"} #if "llama-3" in "llama-3.3-70b-versatile" else None
         )
-        import json
         content = response.choices[0].message.content
         try:
             data = json.loads(content)
@@ -113,3 +113,76 @@ class Llm:
         )
 
         return response.choices[0].message.content
+
+    def generate_sql(self, question: str, table_name: str, schema: list[tuple]) -> str | None:
+        """
+        Converts a natural language question into a PostgreSQL SELECT query
+        using the provided schema context.
+        """
+        schema_str = ", ".join([f"{col} ({dtype})" for col, dtype in schema])
+
+        response = self.client.chat.completions.create(
+            model=API_KEY_MODEL,
+            messages=[
+                {
+                    "role": "system",
+                    "content": f"""
+                        You are a SQL expert. Convert the user question into a valid PostgreSQL SELECT query.
+
+                        Table: {table_name}
+                        Columns: {schema_str}
+
+                        Rules:
+                        - Return only a JSON object with key "sql"
+                        - Only SELECT statements — never INSERT, UPDATE, DELETE, DROP
+                        - Use ILIKE for case-insensitive text search
+                        - Default LIMIT 10 unless the user asks for all results
+                        - Only use columns and tables present in the schema above
+                        - If the question cannot be answered from the schema, return {{"sql": null, "reason": "explain why"}}
+
+                        Example:
+                        Input: "show top 5 youngest people"
+                        Output: {{"sql": "SELECT * FROM {table_name} ORDER BY age ASC LIMIT 5;"}}
+                    """
+                },
+                {
+                    "role": "user",
+                    "content": question
+                }
+            ],
+            response_format={"type": "json_object"}
+        )
+        result = json.loads(response.choices[0].message.content)
+        return result.get("sql")
+
+    def route_query(self, question: str) -> str:
+        """
+        Classifies a question to determine if it should be answered using SQL (structured data)
+        or Vector search (unstructured data).
+        Returns "SQL" or "VECTOR".
+        """
+        response = self.client.chat.completions.create(
+            model=API_KEY_MODEL,
+            messages=[
+                {
+                    "role": "system",
+                    "content": """
+                        You are a RAG query router. Decide whether the user's question is about structured data (metrics, counts, averages, specific tabular fields) or unstructured knowledge (rules, descriptions, general text).
+                        You MUST return a JSON object.
+                        If it's about structured data, output JSON: {"route": "SQL"}
+                        If it's about unstructured knowledge, output JSON: {"route": "VECTOR"}
+
+                        Rules:
+                        - Questions asking for counts, max/min, averages, or filtering specific records (e.g., 'who is the youngest', 'how many people') -> "SQL"
+                        - Questions asking about rules, definitions, histories, or semantic concepts -> "VECTOR"
+                    """
+                },
+                {"role": "user", "content": question}
+            ],
+            response_format={"type": "json_object"}
+        )
+        try:
+            result = json.loads(response.choices[0].message.content)
+            return result.get("route", "VECTOR").upper()
+        except Exception:
+            return "VECTOR"

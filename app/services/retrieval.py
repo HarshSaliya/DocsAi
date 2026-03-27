@@ -1,4 +1,4 @@
-from app.store.qdrant_store import VectorStore
+from app.database.qdrant import VectorStore
 from app.llm import Llm
 from app.core.config import COLLECTION_NAME
 from qdrant_client.models import Prefetch, FusionQuery, Fusion, SparseVector

@@ -5,9 +5,9 @@ import pandas as pd
 
 from app.core.logger import get_logger
 from app.core.config import COLLECTION_NAME
-from app.parsers.router import FileRouter
+from app.parsers.factory import ParserFactory
 from app.services.retrieval import RagPipeline
-from app.store.qdrant_store import VectorStore
+from app.database.qdrant import VectorStore
 
 logger = get_logger(__name__)
 
@@ -96,8 +96,8 @@ with left_col:
             with st.status(f"Ingesting '{uploaded_file.name}' into Memory...", expanded=True) as status:
                 st.write("Extracting Text & Data...")
                 try:
-                    router = FileRouter(file_path=file_path)
-                    parser = router.get_parser()
+                    factory = ParserFactory(file_path=file_path)
+                    parser = factory.get_parser()
                     
                     st.write("Chunking File Content...")
                     chunks = parser.to_chunks()
